@@ -13,8 +13,8 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
 
 ## Table of Contents
 
-- [awesome-LLMs](#awesome-LLMs-)
-  - [Organizations](#Organizations)
+- [awesome-LLMs](#awesome-llms-)
+  - [Organizations](#organizations)
 	- [OpenAI](#openai)
 	- [Google](#google)
 	- [Google, and CMU](#google-and-cmu)
@@ -33,12 +33,11 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
 	- [UC Berkeley](#uc-berkeley)
 	- [AI21](#ai21)
 	- [Anthropic](#anthropic)
-	- [EleutherAI, Stability.ai, and LMU Munich](#eleutherai-stability.ai-and-lmu-munich)
+	- [EleutherAI, Stability.ai, and LMU Munich](#eleutherai-stabilityai-and-lmu-munich)
 	- [Amazon](#amazon)
 	- [Tsinghua University](#tsinghua-university)
 	- [BigScience](#bigscience)
 	- [Huggingface, and Big Science](#huggingface-and-big-science)
-	- [Meta](#meta)
 	- [Meta AI, University of Washington, and University of Hong Kong](#meta-ai-university-of-washington-and-university-of-hong-kong)
 	- [Meta AI](#meta-ai)
 	- [Stanford University](#stanford-university)
@@ -1959,7 +1958,7 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   Title: Galactica: A large language model for science
   model family: transformer
   date created: 2022-11-01
-  organization: Meta
+  organization: Meta AI
   innovation: Galactica is designed to revolutionize the way we access scientific knowledge, moving beyond the traditional store-and-retrieve approach. It efficiently absorbs technical knowledge, including complex LaTeX equations and chemical reactions, and demonstrates superior context-associative capabilities over traditional search engines. This model's architecture and approach highlight its potential to serve as a new, more efficient interface for scientific inquiry.
   pretraining architecture: Decoder
   pretraining task: Causal language modeling
