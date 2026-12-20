@@ -1,0 +1,161 @@
+name: Suggest a new LLM
+description: Propose a large language model to add to the list, with its structured description.
+title: "[New LLM]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a model! This list catalogs **large language models** themselves.
+        Apps, tools, agents and services built on top of LLMs are out of scope.
+
+        Fill in as many properties as are known; only the first few are required.
+        Separate multiple values with commas.
+
+  - type: input
+    id: model-name
+    attributes:
+      label: Model name
+      description: The name to show as the bullet point, e.g. "OpenLLaMA v2".
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Paper or announcement link
+      description: Link to the paper, its ORKG entry, or the official announcement.
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Title of the paper or report introducing the model.
+    validations:
+      required: true
+
+  - type: input
+    id: organization
+    attributes:
+      label: organization
+      description: The organization(s) that created the model; this decides which heading it goes under.
+    validations:
+      required: true
+
+  - type: input
+    id: model-family
+    attributes:
+      label: model family
+
+  - type: input
+    id: date-created
+    attributes:
+      label: date created
+      placeholder: YYYY-MM-DD
+
+  - type: textarea
+    id: innovation
+    attributes:
+      label: innovation
+
+  - type: input
+    id: pretraining-architecture
+    attributes:
+      label: pretraining architecture
+      placeholder: e.g. Decoder, Encoder, Encoder/Decoder
+
+  - type: input
+    id: pretraining-task
+    attributes:
+      label: pretraining task
+      placeholder: e.g. Causal language modeling
+
+  - type: input
+    id: fine-tuning-task
+    attributes:
+      label: fine-tuning task
+
+  - type: textarea
+    id: training-corpus
+    attributes:
+      label: training corpus
+
+  - type: input
+    id: optimizer
+    attributes:
+      label: optimizer
+
+  - type: input
+    id: tokenization
+    attributes:
+      label: tokenization
+
+  - type: input
+    id: number-of-parameters
+    attributes:
+      label: number of parameters
+      placeholder: e.g. 3B, 7B, 13B
+
+  - type: input
+    id: max-parameters
+    attributes:
+      label: maximum number of parameters (in million)
+      placeholder: e.g. 13000
+
+  - type: input
+    id: hardware-used
+    attributes:
+      label: hardware used
+
+  - type: textarea
+    id: hardware-information
+    attributes:
+      label: hardware information
+
+  - type: textarea
+    id: extension
+    attributes:
+      label: extension
+
+  - type: input
+    id: application
+    attributes:
+      label: application
+
+  - type: input
+    id: source-code
+    attributes:
+      label: has source code
+      description: Links to code or model weights.
+
+  - type: input
+    id: blog-post
+    attributes:
+      label: blog post
+
+  - type: input
+    id: license
+    attributes:
+      label: license
+
+  - type: input
+    id: research-problem
+    attributes:
+      label: research problem
+      placeholder: e.g. Large Language Models (LLMs)
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Affiliation / notes
+      description: Anything else reviewers should know, including any affiliation with the model's authors.
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This is a large language model, not an app, tool, agent, dataset or service built on one.
+          required: true

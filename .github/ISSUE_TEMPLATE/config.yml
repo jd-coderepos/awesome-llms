@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Describe the model on the Open Research Knowledge Graph
+    url: https://orkg.org/template/R609825/properties
+    about: Add a structured description of an LLM directly to ORKG using the awesome-LLMs template.

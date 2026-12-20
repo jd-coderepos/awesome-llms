@@ -2,6 +2,12 @@
 
 # awesome-LLMs [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#how-to-contribute)
+[![Maintained](https://img.shields.io/badge/maintained-yes-brightgreen.svg)](https://github.com/jd-coderepos/awesome-llms/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/jd-coderepos/awesome-llms)](https://github.com/jd-coderepos/awesome-llms/commits/main)
+[![ORKG comparison](https://img.shields.io/badge/ORKG-comparison-blue.svg)](https://orkg.org/comparison/R609337/)
+[![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
+
 A compilation of AWESOME things of Large Language Models (LLMs) is presented. Each LLM is detailed through a structured summary, highlighting shared characteristics for easy comparison. This structured approach aligns with the next-generation scholarly communication standards, allowing seamless integration into any Scholarly Knowledge Graph (SKG). A prime example is the machine-actionable [review article](https://orkg.org/review/R609546) on the Open Research Knowledge Graph ([ORKG](https://orkg.org/)) or the [comprehensive comparison](https://orkg.org/comparison/R609337/) of LLMs.
 
 
@@ -2150,6 +2156,13 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
 ----------------------------------------
 
 ## How to Contribute
+
+This list covers **large language models** themselves; apps, tools, agents and services built on top of LLMs are out of scope.
+
+There are two ways to contribute:
+
+- **Open an issue:** use the [Suggest a new LLM](https://github.com/jd-coderepos/awesome-llms/issues/new?template=new-llm.yml) form, which asks for each property below, and a maintainer will add the entry.
+- **Open a pull request:** follow the guidelines below. The pull request description opens with a short checklist to complete.
 
 #### Guidelines
 
