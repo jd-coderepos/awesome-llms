@@ -2097,6 +2097,7 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   ```
 
 - [OpenLLaMA v2](https://orkg.org/paper/R603838/R603840)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
   ```yaml
   Title: OpenLLaMA: An Open Reproduction of LLaMA
