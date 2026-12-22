@@ -23,7 +23,7 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
 
 ## Models by Year
 
-327 models, newest first. Each name links to the full structured description.
+357 models, newest first. Each name links to the full structured description.
 
 ### 2026
 
@@ -32,15 +32,21 @@ Full descriptions: [models/2026.md](models/2026.md)
 | Model | Organization | Date | Parameters | License | Source |
 |---|---|---|---|---|---|
 | [INTELLECT-4](models/2026.md#intellect-4) | Prime Intellect | 2026-12-21 | 284B total, 13B activated | Open, MIT license | [link](https://arxiv.org/abs/2612.35428) |
+| [Nemotron-Labs Cascade-3](models/2026.md#nemotron-labs-cascade-3) | NVidia | 2026-12-18 | 30B total, 3B activated | OpenMDW License 1.1 | [link](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) |
 | [Mistral 5 Flash Preview](models/2026.md#mistral-5-flash-preview) | Mistral AI | 2026-12-17 | 422.1B total, 24.1B activated | Mistral 5 Ecosystem Open-Weight License | [link](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) |
+| [Matilda Quokka 1](models/2026.md#matilda-quokka-1) | Maincode | 2026-12-17 | 39.1B, plus a 0.46B image encoder | Open, Apache 2.0 | [link](https://huggingface.co/Maincode/Matilda-Quokka-1-40B) |
+| [edama-petit 0.1](models/2026.md#edama-petit-01) | Third Intelligence | 2026-12-16 | 31.2B total, 3.2B activated | Open, Apache 2.0 | [link](https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b) |
+| [Hydra 1 Flash](models/2026.md#hydra-1-flash) | Perplexity AI | 2026-12-16 | 321B | Open, MIT license | [link](https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf) |
 | [Apriel Agent Preview](models/2026.md#apriel-agent-preview) | ServiceNow | 2026-12-15 | 26B total, 4B activated | Open, MIT license | [link](https://arxiv.org/abs/2612.25636) |
 | [Nex N3-266B-Base](models/2026.md#nex-n3-266b-base) | Shanghai Innovation Institute | 2026-12-12 | 266B total, 13.8B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2612.19608) |
+| [Nanbeige4.3-3B](models/2026.md#nanbeige43-3b) | Boss Zhipin | 2026-12-08 | 3B (without embeddings) | Open, Apache 2.0 | [link](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) |
 | [Qwen4-35B-A3B](models/2026.md#qwen4-35b-a3b) | Alibaba Cloud | 2026-12-04 | 35B total, 3B activated, plus 20B of n-gram embeddings and a 2B multi-token prediction module | Open, Apache 2.0 | [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | [MedGemma 2](models/2026.md#medgemma-2) | Google | 2026-12-03 | E4B, 26B (4B activated) | Health AI Developer Foundations Terms of Use | [link](https://developers.google.com/health-ai-developer-foundations/medgemma/model-card) |
 | [Molmo 3](models/2026.md#molmo-3) | Allen Institute for AI | 2026-12-03 | 4B, 8B | Open, Apache 2.0 | [link](https://huggingface.co/allenai/Molmo3-8B) |
 | [MiniCPM5-15B-A2.5B](models/2026.md#minicpm5-15b-a25b) | Tsinghua University, and ModelBest | 2026-12-03 | 15B total, 2.5B activated | Open, Apache 2.0 | [link](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) |
 | [LFM3](models/2026.md#lfm3) | Liquid AI | 2026-11-30 | 1.73B | LFM Open License v1.0 | [link](https://arxiv.org/abs/2612.00514) |
 | [Aion 1.0 Instruct](models/2026.md#aion-10-instruct) | Microsoft | 2026-11-18 | 2.3B | Open, MIT license | [link](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B) |
+| [MNN-Pocket-0.3B](models/2026.md#mnn-pocket-03b) | Taobao and Tmall Group | 2026-11-09 | 0.3B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2611.12311) |
 | [ERNIE 5.5 Flash](models/2026.md#ernie-55-flash) | Baidu | 2026-11-05 | 280B total, 14B activated | ERNIE 5.5 Flash Base Model License (Base), Apache 2.0 (Preview) | [link](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) |
 | [Inkling 2](models/2026.md#inkling-2) | Thinking Machines Lab | 2026-11-05 | 594B total, 17B activated (Small), 26.4B total (Mini) | Open, Apache 2.0 | [link](https://huggingface.co/thinkingmachines/Inkling-2-Small) |
 | [Hy4](models/2026.md#hy4) | Tencent | 2026-11-04 | 770B total, 49B activated | Tencent Hy License | [link](https://huggingface.co/tencent/Hy4) |
@@ -49,16 +55,19 @@ Full descriptions: [models/2026.md](models/2026.md)
 | [MiniMax-M3.1-Flash](models/2026.md#minimax-m31-flash) | MiniMax | 2026-10-19 | About 428B total, 23B activated | MiniMax Community License | [link](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) |
 | [MiMo-V2.6](models/2026.md#mimo-v26) | Xiaomi | 2026-10-08 | 310B (15B activated, Flash), 1.02T (42B activated, Pro) | Open, MIT license | [link](https://arxiv.org/abs/2610.11959) |
 | [Mistral Large 4](models/2026.md#mistral-large-4) | Mistral AI | 2026-10-06 | About 1T total, 49B activated (52B with embeddings and output layers) | Mistral Ecosystem Open-Weight License (modified MIT) | [link](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) |
+| [Bienenelfe 1](models/2026.md#bienenelfe-1) | Aleph Alpha | 2026-10-03 | 78B total, 3.5B activated | Open, Apache 2.0 | [link](https://huggingface.co/Aleph-Alpha/Bienenelfe-1) |
 | [Step 5 Preview](models/2026.md#step-5-preview) | StepFun | 2026-09-20 | 600B total, 27B activated | StepFun Model License 1.0 | [link](https://huggingface.co/stepfun-ai/Step-5-Preview) |
 | [DeepSeek-V4.1-Flash](models/2026.md#deepseek-v41-flash) | DeepSeek-AI | 2026-09-17 | 552B backbone, 16B activated in decoding and 8B in prefill | Open, MIT license | [link](https://arxiv.org/abs/2609.19969) |
 | [SEA-LION v4.8](models/2026.md#sea-lion-v48) | AI Singapore | 2026-09-16 | 30B (3B activated), 120B (12B activated) | Open, MIT license | [link](https://arxiv.org/abs/2609.18310) |
 | [Instella-MoE](models/2026.md#instella-moe) | AMD | 2026-09-01 | 16B total, 2.8B activated | Research-only RAIL license | [link](https://arxiv.org/abs/2609.00791) |
 | [A.X K2](models/2026.md#ax-k2) | SK Telecom | 2026-08-31 | 688B total, 33B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2608.30181) |
+| [Qwen3.8-Flash-Next](models/2026.md#qwen38-flash-next) | Alibaba Cloud | 2026-08-26 | 125B total, 6B activated, plus 51B of n-gram embeddings | Qwen Community License 1.0 | [link](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) |
 | [Granite 4.2](models/2026.md#granite-42) | IBM | 2026-08-25 | 3B, 8B, 30B | Open, Apache 2.0 | [link](https://huggingface.co/ibm-granite/granite-4.2-30b) |
 | [Palmyra x6](models/2026.md#palmyra-x6) | Writer | 2026-08-17 | 744B total, 40B activated | Writer commercial license | [link](https://arxiv.org/abs/2608.16620) |
 | [GLM-5.3](models/2026.md#glm-53) | Zhipu AI | 2026-08-14 | About 743B total | GLM-5.3 License (GLM-5.3-Flash is MIT) | [link](https://huggingface.co/zai-org/GLM-5.3) |
 | [Intern-S2-Preview](models/2026.md#intern-s2-preview) | Shanghai AI Laboratory | 2026-08-13 | 35B, 397B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2608.13505) |
 | [Nemotron 3.5 Super and Lightning](models/2026.md#nemotron-35-super-and-lightning) | NVidia | 2026-08-11 | 120B total, 12B activated (Super); 30B total, 3B activated (Lightning) | OpenMDW License 1.1 | [link](https://arxiv.org/abs/2610.38095) |
+| [Muse Glimmer](models/2026.md#muse-glimmer) | Meta AI | 2026-08-10 | 29.6B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2610.24628) |
 | [Motif 3](models/2026.md#motif-3) | Motif Technologies | 2026-08-10 | 314B total, 13.2B activated | Open, MIT license | [link](https://arxiv.org/abs/2608.09119) |
 | [K-EXAONE 2.0](models/2026.md#k-exaone-20) | LG AI Research | 2026-08-05 | 750B total, 37B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2608.04505) |
 | [LLaDA MoE v2](models/2026.md#llada-moe-v2) | Renmin University of China, and Ant Group | 2026-08-04 | 30B total, 3B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2608.03457) |
@@ -134,6 +143,8 @@ Full descriptions: [models/2025.md](models/2025.md)
 | [DeepSeek-V3.2](models/2025.md#deepseek-v32) | DeepSeek-AI | 2025-12-02 | 685B (Hugging Face checkpoint) | Open, MIT license | [link](https://arxiv.org/abs/2512.02556) |
 | [LFM2](models/2025.md#lfm2) | Liquid AI | 2025-11-28 | 350M, 700M, 1.2B, 2.6B, 8.3B (1.5B activated) | LFM Open License v1.0 | [link](https://arxiv.org/abs/2511.23404) |
 | [DeepSeekMath-V2](models/2025.md#deepseekmath-v2) | DeepSeek-AI | 2025-11-27 | 685B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2511.22570) |
+| [Claude Opus 4.5](models/2025.md#claude-opus-45) | Anthropic | 2025-11-24 |  | Closed source, accessible through API | [link](https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf) |
+| [Gemini 3 Pro](models/2025.md#gemini-3-pro) | Google DeepMind | 2025-11-18 |  | Closed source, accessible through API | [link](https://deepmind.google/models/model-cards/gemini-3-pro/) |
 | [Kimi K2 Thinking](models/2025.md#kimi-k2-thinking) | Moonshot AI | 2025-11-06 | 1T total, 32B activated | Modified MIT license | [link](https://huggingface.co/moonshotai/Kimi-K2-Thinking) |
 | [Kimi Linear](models/2025.md#kimi-linear) | Moonshot AI | 2025-10-30 | 48B total, 3B activated | Open, MIT license | [link](https://arxiv.org/abs/2510.26692) |
 | [Tongyi DeepResearch](models/2025.md#tongyi-deepresearch) | Alibaba Cloud | 2025-10-28 | 30.5B total, 3.3B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2510.24701) |
@@ -163,6 +174,7 @@ Full descriptions: [models/2025.md](models/2025.md)
 | [Step-3](models/2025.md#step-3) | StepFun | 2025-07-25 | 321B total (316B language model plus 5B vision encoder), 38B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2507.19427) |
 | [Voxtral](models/2025.md#voxtral) | Mistral AI | 2025-07-17 | 3B (Mini), 24B (Small) | Open, Apache 2.0 | [link](https://arxiv.org/abs/2507.13264) |
 | [EXAONE 4.0](models/2025.md#exaone-40) | LG AI Research | 2025-07-15 | 1.2B, 32B | EXAONE AI Model License (research use) | [link](https://arxiv.org/abs/2507.11407) |
+| [Grok 4](models/2025.md#grok-4) | xAI | 2025-07-09 |  | Closed source, accessible through API | [link](https://x.ai/news/grok-4) |
 | [SmolLM3](models/2025.md#smollm3) | Huggingface | 2025-07-08 | 3B | Open, Apache 2.0 | [link](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
 | [MedGemma](models/2025.md#medgemma) | Google | 2025-07-07 | 4B, 27B | Health AI Developer Foundations Terms of Use | [link](https://arxiv.org/abs/2507.05201) |
 | [GLM-4.1V-Thinking and GLM-4.5V](models/2025.md#glm-41v-thinking-and-glm-45v) | Zhipu AI | 2025-07-01 | 9B (GLM-4.1V-Thinking), 106B (12B activated, GLM-4.5V) | Open, MIT license | [link](https://arxiv.org/abs/2507.01006) |
@@ -172,6 +184,7 @@ Full descriptions: [models/2025.md](models/2025.md)
 | [Gemma 3n](models/2025.md#gemma-3n) | Google DeepMind | 2025-06-26 | 5B (E2B), 8B (E4B) | Gemma Terms of Use | [link](https://ai.google.dev/gemma/docs/gemma-3n/model_card) |
 | [Mercury](models/2025.md#mercury) | Inception Labs | 2025-06-17 | Not disclosed | Closed source, available through API | [link](https://arxiv.org/abs/2506.17298) |
 | [MiniMax-M1](models/2025.md#minimax-m1) | MiniMax | 2025-06-16 | 456B total, 45.9B activated | Open, Apache 2.0 | [link](https://arxiv.org/abs/2506.13585) |
+| [Kimi-Dev](models/2025.md#kimi-dev) | Moonshot AI | 2025-06-16 | 72B | Open, MIT license | [link](https://arxiv.org/abs/2509.23045) |
 | [Magistral](models/2025.md#magistral) | Mistral AI | 2025-06-12 | Magistral Small: 24B (Magistral Medium not disclosed) | Apache 2.0 (Magistral Small); Magistral Medium is closed | [link](https://arxiv.org/abs/2506.10910) |
 | [MiniCPM4](models/2025.md#minicpm4) | Tsinghua University, and ModelBest | 2025-06-09 | 0.5B, 8B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2506.07900) |
 | [dots.llm1](models/2025.md#dotsllm1) | rednote hi lab | 2025-06-06 | 142B total, 14B activated | Open, MIT license | [link](https://arxiv.org/abs/2506.05767) |
@@ -184,7 +197,9 @@ Full descriptions: [models/2025.md](models/2025.md)
 | [Phi-4-reasoning](models/2025.md#phi-4-reasoning) | Microsoft | 2025-04-30 | 14B | Open, MIT license | [link](https://arxiv.org/abs/2504.21318) |
 | [DeepSeek-Prover-V2](models/2025.md#deepseek-prover-v2) | DeepSeek-AI | 2025-04-30 | 7B, 671B | DeepSeek Model License | [link](https://arxiv.org/abs/2504.21801) |
 | [Kimi-Audio](models/2025.md#kimi-audio) | Moonshot AI | 2025-04-25 | 7B | MIT license, Apache 2.0 for parts derived from Qwen2.5 | [link](https://arxiv.org/abs/2504.18425) |
+| [o3 and o4-mini](models/2025.md#o3-and-o4-mini) | OpenAI | 2025-04-16 |  | Closed source, accessible through API | [link](https://openai.com/index/o3-o4-mini-system-card/) |
 | [BitNet b1.58 2B4T](models/2025.md#bitnet-b158-2b4t) | Microsoft | 2025-04-16 | 2B | Open, MIT license | [link](https://arxiv.org/abs/2504.12285) |
+| [InternVL3](models/2025.md#internvl3) | Shanghai AI Laboratory | 2025-04-14 | 1B, 2B, 8B, 9B, 14B, 38B, 78B | MIT (code), Qwen License (InternVL3-78B weights) | [link](https://arxiv.org/abs/2504.10479) |
 | [Kimi-VL](models/2025.md#kimi-vl) | Moonshot AI | 2025-04-10 | 16B total, 2.8B activated, plus a 400M vision encoder | Open, MIT license | [link](https://arxiv.org/abs/2504.07491) |
 | [Pangu Ultra](models/2025.md#pangu-ultra) | Huawei | 2025-04-10 | 135B | Closed source, available to Huawei commercial customers | [link](https://arxiv.org/abs/2504.07866) |
 | [Seed1.5-Thinking](models/2025.md#seed15-thinking) | ByteDance Seed | 2025-04-10 | 200B total, 20B activated | Closed source, available through API (Volcano Engine) | [link](https://arxiv.org/abs/2504.13914) |
@@ -215,11 +230,15 @@ Full descriptions: [models/2024.md](models/2024.md)
 | [DeepSeek-V3](models/2024.md#deepseek-v3) | DeepSeek-AI | 2024-12-27 | 671B total, 37B activated per token | MIT (code), DeepSeek Model License (weights) | [link](https://arxiv.org/abs/2412.19437) |
 | [o1](models/2024.md#o1) | OpenAI | 2024-12-21 |  | Closed source, accessible through API | [link](https://arxiv.org/abs/2412.16720) |
 | [Qwen2.5](models/2024.md#qwen25) | Alibaba Cloud | 2024-12-19 | 0.5B, 1.5B, 3B, 7B, 14B, 32B, 72B | Apache 2.0 (3B and 72B: Qwen License) | [link](https://arxiv.org/abs/2412.15115) |
+| [ModernBERT](models/2024.md#modernbert) | Answer.AI, and LightOn | 2024-12-18 | 149M, 395M | Open, Apache 2.0 | [link](https://arxiv.org/abs/2412.13663) |
 | [Phi-4](models/2024.md#phi-4) | Microsoft | 2024-12-12 | 14B | Open, MIT license | [link](https://arxiv.org/abs/2412.08905) |
 | [Llama 3.3](models/2024.md#llama-33) | Meta AI | 2024-12-06 | 70B | Llama 3.3 Community License Agreement | [link](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) |
+| [Aya Expanse](models/2024.md#aya-expanse) | Cohere | 2024-12-05 | 8B, 32B | Limited, non-commercial license CC-BY-NC-4.0 | [link](https://arxiv.org/abs/2412.04261) |
 | [Amazon Nova](models/2024.md#amazon-nova) | Amazon | 2024-12-03 |  | Closed source | [link](https://arxiv.org/abs/2506.12103) |
+| [Yi-Lightning](models/2024.md#yi-lightning) | 01.AI | 2024-12-02 |  | Closed source, accessible through API | [link](https://arxiv.org/abs/2412.01253) |
 | [Tulu 3](models/2024.md#tulu-3) | Allen Institute for AI | 2024-11-22 | 8B, 70B, 405B | Llama 3.1 Community License | [link](https://arxiv.org/abs/2411.15124) |
 | [Hymba](models/2024.md#hymba) | NVidia | 2024-11-20 | 125M, 350M, 1.5B | NVIDIA Open Model License | [link](https://arxiv.org/abs/2411.13676) |
+| [OpenCoder](models/2024.md#opencoder) | INF, and M-A-P | 2024-11-07 | 1.5B, 8B | INF License | [link](https://arxiv.org/abs/2411.04905) |
 | [Hunyuan-Large](models/2024.md#hunyuan-large) | Tencent | 2024-11-04 | 389B total, 52B activated | Tencent Hunyuan License | [link](https://arxiv.org/abs/2411.02265) |
 | [Pixtral 12B](models/2024.md#pixtral-12b) | Mistral AI | 2024-10-09 | 12B decoder plus 400M vision encoder | Open, Apache 2.0 | [link](https://arxiv.org/abs/2410.07073) |
 | [Falcon Mamba](models/2024.md#falcon-mamba) | Technology Innovation Institute | 2024-10-07 | 7B | TII Falcon Mamba 7B License (based on Apache 2.0) | [link](https://arxiv.org/abs/2410.05355) |
@@ -235,10 +254,12 @@ Full descriptions: [models/2024.md](models/2024.md)
 | [Gemma 2](models/2024.md#gemma-2) | Google DeepMind | 2024-07-31 | 2B, 9B, 27B | Gemma Terms of Use | [link](https://arxiv.org/abs/2408.00118) |
 | [Apple Foundation Model (AFM)](models/2024.md#apple-foundation-model-afm) | Apple | 2024-07-29 | AFM-on-device: about 3B (AFM-server not disclosed) | Closed source | [link](https://arxiv.org/abs/2407.21075) |
 | [Qwen2](models/2024.md#qwen2) | Alibaba Cloud | 2024-07-15 | 0.5B, 1.5B, 7B, 72B, and 57B-A14B (MoE) | Apache 2.0 (72B: Tongyi Qianwen License) | [link](https://arxiv.org/abs/2407.10671) |
+| [PaliGemma](models/2024.md#paligemma) | Google DeepMind | 2024-07-10 | 3B | Gemma Terms of Use | [link](https://arxiv.org/abs/2407.07726) |
 | [GLM-4](models/2024.md#glm-4) | Zhipu AI | 2024-06-18 | GLM-4-9B (larger GLM-4 sizes not disclosed) | GLM-4 License | [link](https://arxiv.org/abs/2406.12793) |
 | [Nemotron-4 340B](models/2024.md#nemotron-4-340b) | NVidia | 2024-06-17 | 340B | NVIDIA Open Model License | [link](https://arxiv.org/abs/2406.11704) |
 | [DeepSeek-Coder-V2](models/2024.md#deepseek-coder-v2) | DeepSeek-AI | 2024-06-17 | 16B (2.4B active), 236B (21B active) | MIT (code), DeepSeek Model License (weights) | [link](https://arxiv.org/abs/2406.11931) |
 | [CodeGemma](models/2024.md#codegemma) | Google DeepMind | 2024-06-17 | 2B, 7B | Gemma Terms of Use | [link](https://arxiv.org/abs/2406.11409) |
+| [Index-1.9B](models/2024.md#index-19b) | Bilibili | 2024-06-13 | 1.9B | Apache 2.0 (code), Index-1.9B Model License (weights) | [link](https://arxiv.org/abs/2607.09885) |
 | [Mamba-2](models/2024.md#mamba-2) | Carnegie Mellon University, and Princeton University | 2024-05-31 | 130M, 370M, 780M, 1.3B, 2.7B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2405.21060) |
 | [Zamba](models/2024.md#zamba) | Zyphra | 2024-05-26 | 7B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2405.16712) |
 | [Aya 23](models/2024.md#aya-23) | Cohere | 2024-05-23 | 8B, 35B | CC BY-NC 4.0 | [link](https://arxiv.org/abs/2405.15032) |
@@ -248,6 +269,7 @@ Full descriptions: [models/2024.md](models/2024.md)
 | [Granite Code](models/2024.md#granite-code) | IBM | 2024-05-07 | 3B, 8B, 20B, 34B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2405.04324) |
 | [Phi-3](models/2024.md#phi-3) | Microsoft | 2024-04-22 | 3.8B (mini), 7B (small), 14B (medium) | Open, MIT license | [link](https://arxiv.org/abs/2404.14219) |
 | [OpenELM](models/2024.md#openelm) | Apple | 2024-04-22 | 270M, 450M, 1.1B, 3B | Apple Sample Code License | [link](https://arxiv.org/abs/2404.14619) |
+| [RecurrentGemma](models/2024.md#recurrentgemma) | Google DeepMind | 2024-04-11 | 2B, 9B | Gemma Terms of Use | [link](https://arxiv.org/abs/2404.07839) |
 | [MiniCPM](models/2024.md#minicpm) | Tsinghua University, and ModelBest | 2024-04-09 | 1.2B, 2.4B (non-embedding) | Apache 2.0 (code), MiniCPM Model License (weights) | [link](https://arxiv.org/abs/2404.06395) |
 | [RWKV Eagle and Finch](models/2024.md#rwkv-eagle-and-finch) | RWKV Project | 2024-04-08 | Eagle: 0.46B to 7.5B; Finch: 1.6B, 3.1B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2404.05892) |
 | [Jamba](models/2024.md#jamba) | AI21 | 2024-03-28 | 52B total, 12B active | Open, Apache 2.0 | [link](https://arxiv.org/abs/2403.19887) |
@@ -292,17 +314,22 @@ Full descriptions: [models/2023.md](models/2023.md)
 | [phi-1.5](models/2023.md#phi-15) | Microsoft | 2023-09-11 | 1.3B | Open, MIT license | [link](https://arxiv.org/abs/2309.05463) |
 | [JAIS](models/2023.md#jais) | Cerebras, Mohamed bin Zayed University of Artificial Intelligence, and Inception | 2023-08-30 | 1.3B, 6.7B, and 13B | Apache 2.0 | [link](https://orkg.org/paper/R609266) |
 | [Code Llama](models/2023.md#code-llama) | Meta AI | 2023-08-24 | 7B, 13B, 34B, 70B | Llama 2 Community License | [link](https://arxiv.org/abs/2308.12950) |
+| [Qwen-VL](models/2023.md#qwen-vl) | Alibaba Cloud | 2023-08-24 | 9.6B | Tongyi Qianwen License | [link](https://arxiv.org/abs/2308.12966) |
 | [Llama 2](models/2023.md#llama-2) | Meta AI | 2023-07-18 | 7B, 13B, 34B, 70B | Llama 2 Community License Agreement | [link](https://orkg.org/paper/R602332) |
 | [OpenLLaMA v2](models/2023.md#openllama-v2) | Berkeley AI Research | 2023-07-16 | 3B, 7B | Apache 2.0 | [link](https://orkg.org/paper/R603838/R603840) |
 | [MPT-30B](models/2023.md#mpt-30b) | MosaicML | 2023-06-22 | 30B | Apache 2.0 | [link](https://orkg.org/paper/R602501) |
+| [phi-1](models/2023.md#phi-1) | Microsoft | 2023-06-20 | 350M, 1.3B | Open, MIT license | [link](https://arxiv.org/abs/2306.11644) |
 | [OpenLLaMA v1](models/2023.md#openllama-v1) | Berkeley AI Research | 2023-06-16 | 3B, 7B, 13B | Apache 2.0 | [link](https://orkg.org/paper/R603838/R603839) |
 | [WizardCoder](models/2023.md#wizardcoder) | Microsoft | 2023-06-14 | 1B, 3B, 7B, 13B, 15B, and 34B | Non-commercial license | [link](https://orkg.org/paper/R609227) |
 | [Orca](models/2023.md#orca) | Microsoft | 2023-06-05 | 13B | Non-commercial license | [link](https://orkg.org/paper/R609298) |
 | [Falcon](models/2023.md#falcon) | Technology Innovation Institute | 2023-05-25 | 7B, 40B | Apache 2.0 | [link](https://orkg.org/paper/R602339/R602340) |
+| [PaLM 2](models/2023.md#palm-2) | Google | 2023-05-17 |  | Closed source | [link](https://arxiv.org/abs/2305.10403) |
 | [StarCoder](models/2023.md#starcoder) | BigCode Project | 2023-05-09 | 15.5B | OpenRAIL-M license | [link](https://orkg.org/paper/R609229) |
 | [MPT-7B](models/2023.md#mpt-7b) | MosaicML | 2023-05-05 | 7B | Apache 2.0 | [link](https://orkg.org/paper/R602349) |
 | [WizardLM](models/2023.md#wizardlm) | Microsoft | 2023-04-24 | 7B | Non-commercial license | [link](https://orkg.org/paper/R609231) |
 | [WizardMath](models/2023.md#wizardmath) | Microsoft | 2023-04-24 | 7B, 13B, and 70B | Non-commercial license | [link](https://orkg.org/paper/R609258) |
+| [LLaVA](models/2023.md#llava) | University of Wisconsin-Madison, Microsoft Research, and Columbia University | 2023-04-17 | 7B, 13B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2304.08485) |
+| [Cerebras-GPT](models/2023.md#cerebras-gpt) | Cerebras | 2023-04-06 | 111M, 256M, 590M, 1.3B, 2.7B, 6.7B, 13B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2304.03208) |
 | [Vicuna](models/2023.md#vicuna) | Large Model Systems Organization | 2023-03-30 | 7B, 13B, 33B | Non-commercial license | [link](https://orkg.org/paper/R602383) |
 | [BloombergGPT](models/2023.md#bloomberggpt) | Bloomberg, and Johns Hopkins University | 2023-03-30 | 50B | Closed source | [link](https://arxiv.org/abs/2303.17564) |
 | [GPT-4](models/2023.md#gpt-4) | OpenAI | 2023-03-14 | 170T | Closed source, accessible through API | [link](https://orkg.org/paper/R603883) |
@@ -322,6 +349,7 @@ Full descriptions: [models/2022.md](models/2022.md)
 | [Flan-T5](models/2022.md#flan-t5) | Google | 2022-11-01 | 80M (Flan-T5-Small), 250M (Flan-T5-Base), 780M (FLan-T5-Large), 3B (Flan-T5-XL), and 11B (Flan-T5-XXL). | Apache 2.0 | [link](https://orkg.org/paper/R375926/R375931) |
 | [Flan-PaLM](models/2022.md#flan-palm) | Google | 2022-11-01 | 8B, 62B, 540B | closed source | [link](https://orkg.org/paper/R375926/R595030) |
 | [Galactica](models/2022.md#galactica) | Meta AI | 2022-11-01 | mini: 125M, base: 1.3B, standard: 6.7B, large: 30B, huge: 120B | Limited, non-commerical CC BY-NC 4.0 license | [link](https://orkg.org/paper/R595034) |
+| [GLM-130B](models/2022.md#glm-130b) | Tsinghua University, and Zhipu AI | 2022-10-05 | 130B | Apache 2.0 (code), GLM-130B Model License (weights) | [link](https://arxiv.org/abs/2210.02414) |
 | [Sparrow](models/2022.md#sparrow) | Deepmind | 2022-09-01 | 70B | closed source | [link](https://orkg.org/paper/R370983) |
 | [BlenderBot 3](models/2022.md#blenderbot-3) | Facebook | 2022-08-01 | 3B, 30B and 175B | Limited, non-commercial, research only | [link](https://orkg.org/paper/R370981) |
 | [AlexaTM 20B](models/2022.md#alexatm-20b) | Amazon | 2022-08-01 | 20B | Limited, non-commercial | [link](https://orkg.org/paper/R594025) |
@@ -337,6 +365,7 @@ Full descriptions: [models/2022.md](models/2022.md)
 | [PaLM](models/2022.md#palm) | Google | 2022-04-01 | 8B, 62B, and 540B | closed source | [link](https://orkg.org/paper/R370963/R370964) |
 | [Flamingo](models/2022.md#flamingo) | Deepmind | 2022-04-01 | 80B (largest) | closed source | [link](https://orkg.org/paper/R370960/R370961) |
 | [GPT-NeoX-20B](models/2022.md#gpt-neox-20b) | EleutherAI | 2022-04-01 | 20B | Apache 2.0 | [link](https://orkg.org/paper/R320520/R370962) |
+| [CodeGen](models/2022.md#codegen) | Salesforce | 2022-03-25 | 350M, 2.7B, 6.1B, 16.1B | Apache 2.0 (code), BSD 3-Clause (weights) | [link](https://arxiv.org/abs/2203.13474) |
 | [Chinchilla](models/2022.md#chinchilla) | Deepmind | 2022-03-01 | 70B | closed source | [link](https://orkg.org/paper/R370944/R370945) |
 | [GopherCite](models/2022.md#gophercite) | Deepmind | 2022-03-01 | 280B | closed source | [link](https://orkg.org/paper/R370951) |
 | [SeeKer](models/2022.md#seeker) | Facebook | 2022-03-01 | SeeKeR Dialogue: 400M, 3B; SeeKeR LM: 365M, 762M, 1.5B, R2C2 BlenderBot: 400M, 3B | the code is open sourced | [link](https://orkg.org/paper/R370953) |
@@ -377,6 +406,7 @@ Full descriptions: [models/2020.md](models/2020.md)
 
 | Model | Organization | Date | Parameters | License | Source |
 |---|---|---|---|---|---|
+| [mT5](models/2020.md#mt5) | Google | 2020-10-22 | 300M, 580M, 1.2B, 3.7B, 13B | Open, Apache 2.0 | [link](https://arxiv.org/abs/2010.11934) |
 | [ViT](models/2020.md#vit) | Google | 2020-10-01 | 86M(Base) to 632M (Huge) | N/A | [link](https://orkg.org/paper/R370901/R370902) |
 | [Big Bird](models/2020.md#big-bird) | Google | 2020-07-01 | Depends on the overall architecture | Open, Apache 2.0 | [link](https://orkg.org/paper/R370899/R370900) |
 | [DeBERTa](models/2020.md#deberta) | Microsoft | 2020-06-01 | 100M (Base), 350M (Large), 700M (X-large), and 1.5B (XX-large) | Open, MIT license | [link](https://orkg.org/paper/R595016) |
@@ -419,67 +449,73 @@ Full descriptions: [models/2018.md](models/2018.md)
 
 Ordered by each organization's earliest model in the list.
 
-- <a name="openai"></a>**OpenAI**: [GPT-1](models/2018.md#gpt-1), [GPT-2](models/2019.md#gpt-2), [GPT-3](models/2020.md#gpt-3), [DALL-E](models/2021.md#dall-e), [CLIP](models/2021.md#clip), [GLIDE](models/2021.md#glide), [InstructGPT](models/2022.md#instructgpt), [DALL-E 2](models/2022.md#dall-e-2), [ChatGPT](models/2022.md#chatgpt), [GPT-4](models/2023.md#gpt-4), [GPT-4o](models/2024.md#gpt-4o), [o1](models/2024.md#o1), [GPT-5](models/2025.md#gpt-5), [gpt-oss](models/2025.md#gpt-oss)
-- <a name="google"></a>**Google**: [BERT](models/2018.md#bert), [ALBERT](models/2019.md#albert), [T5](models/2019.md#t5), [Big Bird](models/2020.md#big-bird), [ViT](models/2020.md#vit), [Switch](models/2021.md#switch), [GLaM](models/2021.md#glam), [LAMDA](models/2022.md#lamda), [FLAN](models/2022.md#flan), [PaLM](models/2022.md#palm), [UL2](models/2022.md#ul2), [Imagen](models/2022.md#imagen), [Minerva](models/2022.md#minerva), [Flan-T5](models/2022.md#flan-t5), [Flan-PaLM](models/2022.md#flan-palm), [MedGemma](models/2025.md#medgemma), [MedGemma 2](models/2026.md#medgemma-2)
+- <a name="openai"></a>**OpenAI**: [GPT-1](models/2018.md#gpt-1), [GPT-2](models/2019.md#gpt-2), [GPT-3](models/2020.md#gpt-3), [DALL-E](models/2021.md#dall-e), [CLIP](models/2021.md#clip), [GLIDE](models/2021.md#glide), [InstructGPT](models/2022.md#instructgpt), [DALL-E 2](models/2022.md#dall-e-2), [ChatGPT](models/2022.md#chatgpt), [GPT-4](models/2023.md#gpt-4), [GPT-4o](models/2024.md#gpt-4o), [o1](models/2024.md#o1), [o3 and o4-mini](models/2025.md#o3-and-o4-mini), [GPT-5](models/2025.md#gpt-5), [gpt-oss](models/2025.md#gpt-oss)
+- <a name="google"></a>**Google**: [BERT](models/2018.md#bert), [ALBERT](models/2019.md#albert), [T5](models/2019.md#t5), [Big Bird](models/2020.md#big-bird), [ViT](models/2020.md#vit), [mT5](models/2020.md#mt5), [Switch](models/2021.md#switch), [GLaM](models/2021.md#glam), [LAMDA](models/2022.md#lamda), [FLAN](models/2022.md#flan), [PaLM](models/2022.md#palm), [UL2](models/2022.md#ul2), [Imagen](models/2022.md#imagen), [Minerva](models/2022.md#minerva), [Flan-T5](models/2022.md#flan-t5), [Flan-PaLM](models/2022.md#flan-palm), [PaLM 2](models/2023.md#palm-2), [MedGemma](models/2025.md#medgemma), [MedGemma 2](models/2026.md#medgemma-2)
 - <a name="google-and-cmu"></a>**Google, and CMU**: [Transformer XL](models/2019.md#transformer-xl), [XLNet](models/2019.md#xlnet)
 - <a name="pengcheng-lab-and-baidu"></a>**Pengcheng Lab, and Baidu**: [ERNIE](models/2019.md#ernie)
 - <a name="google-and-university-of-washington"></a>**Google, and University of Washington**: [RoBERTa](models/2019.md#roberta)
-- <a name="salesforce"></a>**Salesforce**: [CTRL](models/2019.md#ctrl)
+- <a name="salesforce"></a>**Salesforce**: [CTRL](models/2019.md#ctrl), [CodeGen](models/2022.md#codegen)
 - <a name="deepmind"></a>**Deepmind**: [AlphaFold](models/2019.md#alphafold), [Gopher](models/2021.md#gopher), [Chinchilla](models/2022.md#chinchilla), [GopherCite](models/2022.md#gophercite), [Flamingo](models/2022.md#flamingo), [Gato](models/2022.md#gato), [Sparrow](models/2022.md#sparrow)
 - <a name="facebook"></a>**Facebook**: [BART](models/2019.md#bart), [XLM-RoBERTa](models/2019.md#xlm-roberta), [mBART](models/2020.md#mbart), [HTLM](models/2021.md#htlm), [CM3](models/2022.md#cm3), [SeeKer](models/2022.md#seeker), [OPT](models/2022.md#opt), [BlenderBot 3](models/2022.md#blenderbot-3)
-- <a name="microsoft"></a>**Microsoft**: [DialoGPT](models/2019.md#dialogpt), [DeBERTa](models/2020.md#deberta), [Swin Transformer](models/2021.md#swin-transformer), [Godel](models/2022.md#godel), [E5](models/2022.md#e5), [WizardLM](models/2023.md#wizardlm), [WizardMath](models/2023.md#wizardmath), [Orca](models/2023.md#orca), [WizardCoder](models/2023.md#wizardcoder), [phi-1.5](models/2023.md#phi-15), [Orca 2](models/2023.md#orca-2), [Phi-3](models/2024.md#phi-3), [Phi-4](models/2024.md#phi-4), [Phi-4-mini](models/2025.md#phi-4-mini), [BitNet b1.58 2B4T](models/2025.md#bitnet-b158-2b4t), [Phi-4-reasoning](models/2025.md#phi-4-reasoning), [Sigma-MoE-Tiny](models/2025.md#sigma-moe-tiny), [Aion 1.0 Instruct](models/2026.md#aion-10-instruct)
+- <a name="microsoft"></a>**Microsoft**: [DialoGPT](models/2019.md#dialogpt), [DeBERTa](models/2020.md#deberta), [Swin Transformer](models/2021.md#swin-transformer), [Godel](models/2022.md#godel), [E5](models/2022.md#e5), [WizardLM](models/2023.md#wizardlm), [WizardMath](models/2023.md#wizardmath), [Orca](models/2023.md#orca), [WizardCoder](models/2023.md#wizardcoder), [phi-1](models/2023.md#phi-1), [phi-1.5](models/2023.md#phi-15), [Orca 2](models/2023.md#orca-2), [Phi-3](models/2024.md#phi-3), [Phi-4](models/2024.md#phi-4), [Phi-4-mini](models/2025.md#phi-4-mini), [BitNet b1.58 2B4T](models/2025.md#bitnet-b158-2b4t), [Phi-4-reasoning](models/2025.md#phi-4-reasoning), [Sigma-MoE-Tiny](models/2025.md#sigma-moe-tiny), [Aion 1.0 Instruct](models/2026.md#aion-10-instruct)
 - <a name="huggingface"></a>**Huggingface**: [DistilBERT](models/2019.md#distilbert), [Zephyr](models/2023.md#zephyr), [SmolLM2](models/2025.md#smollm2), [SmolLM3](models/2025.md#smollm3)
 - <a name="google-and-imperial-college-london"></a>**Google, and Imperial College London**: [Pegasus](models/2019.md#pegasus)
 - <a name="google-and-stanford"></a>**Google, and Stanford**: [ELECTRA](models/2020.md#electra)
-- <a name="nvidia"></a>**NVidia**: [Megatron](models/2020.md#megatron), [Megatron-Turing NLG](models/2021.md#megatron-turing-nlg), [Global Context ViT](models/2022.md#global-context-vit), [Nemotron-4 340B](models/2024.md#nemotron-4-340b), [Hymba](models/2024.md#hymba), [Nemotron-H](models/2025.md#nemotron-h), [Llama-Nemotron](models/2025.md#llama-nemotron), [Nemotron Nano 2](models/2025.md#nemotron-nano-2), [Nemotron 3 Nano](models/2025.md#nemotron-3-nano), [Nemotron 3 Ultra](models/2026.md#nemotron-3-ultra), [Nemotron 3.5 Super and Lightning](models/2026.md#nemotron-35-super-and-lightning)
+- <a name="nvidia"></a>**NVidia**: [Megatron](models/2020.md#megatron), [Megatron-Turing NLG](models/2021.md#megatron-turing-nlg), [Global Context ViT](models/2022.md#global-context-vit), [Nemotron-4 340B](models/2024.md#nemotron-4-340b), [Hymba](models/2024.md#hymba), [Nemotron-H](models/2025.md#nemotron-h), [Llama-Nemotron](models/2025.md#llama-nemotron), [Nemotron Nano 2](models/2025.md#nemotron-nano-2), [Nemotron 3 Nano](models/2025.md#nemotron-3-nano), [Nemotron 3 Ultra](models/2026.md#nemotron-3-ultra), [Nemotron 3.5 Super and Lightning](models/2026.md#nemotron-35-super-and-lightning), [Nemotron-Labs Cascade-3](models/2026.md#nemotron-labs-cascade-3)
 - <a name="eleutherai"></a>**EleutherAI**: [GPT-Neo](models/2021.md#gpt-neo), [GPT-J](models/2021.md#gpt-j), [GPT-NeoX-20B](models/2022.md#gpt-neox-20b), [Pythia](models/2023.md#pythia), [Llemma](models/2023.md#llemma)
 - <a name="facebook-google-and-uc-berkeley"></a>**Facebook, Google, and UC Berkeley**: [Decision Transformers](models/2021.md#decision-transformers)
 - <a name="uc-berkeley"></a>**UC Berkeley**: [Trajectory Transformers](models/2021.md#trajectory-transformers)
 - <a name="ai21"></a>**AI21**: [Jurassic-1](models/2021.md#jurassic-1), [Jamba](models/2024.md#jamba), [Jamba-1.5](models/2024.md#jamba-15), [Jamba2](models/2026.md#jamba2)
-- <a name="anthropic"></a>**Anthropic**: [Anthropic Assistant](models/2021.md#anthropic-assistant), [Claude 3](models/2024.md#claude-3)
+- <a name="anthropic"></a>**Anthropic**: [Anthropic Assistant](models/2021.md#anthropic-assistant), [Claude 3](models/2024.md#claude-3), [Claude Opus 4.5](models/2025.md#claude-opus-45)
 - <a name="eleutherai-stabilityai-and-lmu-munich"></a>**EleutherAI, Stability.ai, and LMU Munich**: [StableDiffusion](models/2021.md#stablediffusion)
 - <a name="amazon"></a>**Amazon**: [DQ-BART](models/2022.md#dq-bart), [AlexaTM 20B](models/2022.md#alexatm-20b), [Amazon Nova](models/2024.md#amazon-nova)
 - <a name="tsinghua-university"></a>**Tsinghua University**: [GLM](models/2022.md#glm)
 - <a name="bigscience"></a>**BigScience**: [T0](models/2022.md#t0)
 - <a name="huggingface-and-big-science"></a>**Huggingface, and Big Science**: [BLOOM](models/2022.md#bloom)
-- <a name="meta-ai"></a>**Meta AI**: [Galactica](models/2022.md#galactica), [LLaMA](models/2023.md#llama), [Llama 2](models/2023.md#llama-2), [Code Llama](models/2023.md#code-llama), [MobileLLM](models/2024.md#mobilellm), [Chameleon](models/2024.md#chameleon), [Llama 3](models/2024.md#llama-3), [Llama 3.3](models/2024.md#llama-33), [Llama 4](models/2025.md#llama-4)
+- <a name="tsinghua-university-and-zhipu-ai"></a>**Tsinghua University, and Zhipu AI**: [GLM-130B](models/2022.md#glm-130b)
+- <a name="meta-ai"></a>**Meta AI**: [Galactica](models/2022.md#galactica), [LLaMA](models/2023.md#llama), [Llama 2](models/2023.md#llama-2), [Code Llama](models/2023.md#code-llama), [MobileLLM](models/2024.md#mobilellm), [Chameleon](models/2024.md#chameleon), [Llama 3](models/2024.md#llama-3), [Llama 3.3](models/2024.md#llama-33), [Llama 4](models/2025.md#llama-4), [Muse Glimmer](models/2026.md#muse-glimmer)
 - <a name="meta-ai-university-of-washington-and-university-of-hong-kong"></a>**Meta AI, University of Washington, and University of Hong Kong**: [InstructOR](models/2022.md#instructor)
 - <a name="stanford-university"></a>**Stanford University**: [Alpaca](models/2023.md#alpaca)
 - <a name="large-model-systems-organization"></a>**Large Model Systems Organization**: [Vicuna](models/2023.md#vicuna)
 - <a name="bloomberg-and-johns-hopkins-university"></a>**Bloomberg, and Johns Hopkins University**: [BloombergGPT](models/2023.md#bloomberggpt)
+- <a name="cerebras"></a>**Cerebras**: [Cerebras-GPT](models/2023.md#cerebras-gpt)
+- <a name="university-of-wisconsin-madison-microsoft-research-and-columbia-university"></a>**University of Wisconsin-Madison, Microsoft Research, and Columbia University**: [LLaVA](models/2023.md#llava)
 - <a name="mosaicml"></a>**MosaicML**: [MPT-7B](models/2023.md#mpt-7b), [MPT-30B](models/2023.md#mpt-30b)
 - <a name="bigcode-project"></a>**BigCode Project**: [StarCoder](models/2023.md#starcoder), [StarCoder 2](models/2024.md#starcoder-2)
 - <a name="technology-innovation-institute"></a>**Technology Innovation Institute**: [Falcon](models/2023.md#falcon), [Falcon 180B](models/2023.md#falcon-180b), [Falcon Mamba](models/2024.md#falcon-mamba), [Falcon-H1](models/2025.md#falcon-h1), [Falcon-H1R](models/2026.md#falcon-h1r)
 - <a name="berkeley-ai-research"></a>**Berkeley AI Research**: [OpenLLaMA v1](models/2023.md#openllama-v1), [OpenLLaMA v2](models/2023.md#openllama-v2)
+- <a name="alibaba-cloud"></a>**Alibaba Cloud**: [Qwen-VL](models/2023.md#qwen-vl), [Qwen](models/2023.md#qwen), [Qwen2](models/2024.md#qwen2), [Qwen2.5-Coder](models/2024.md#qwen25-coder), [Qwen2.5-Math](models/2024.md#qwen25-math), [Qwen2.5](models/2024.md#qwen25), [Qwen2.5-VL](models/2025.md#qwen25-vl), [Qwen2.5-Omni](models/2025.md#qwen25-omni), [Qwen3](models/2025.md#qwen3), [Qwen3-Next](models/2025.md#qwen3-next), [Qwen3-Omni](models/2025.md#qwen3-omni), [Qwen3-VL](models/2025.md#qwen3-vl), [Tongyi DeepResearch](models/2025.md#tongyi-deepresearch), [Qwen3.5](models/2026.md#qwen35), [Qwen3-Coder-Next](models/2026.md#qwen3-coder-next), [Qwen3.6](models/2026.md#qwen36), [Qwen3.5-Omni](models/2026.md#qwen35-omni), [Qwen3.8](models/2026.md#qwen38), [Qwen3.8-Flash-Next](models/2026.md#qwen38-flash-next), [Qwen4-35B-A3B](models/2026.md#qwen4-35b-a3b)
 - <a name="cerebras-mohamed-bin-zayed-university-of-artificial-intelligence-and-inception"></a>**Cerebras, Mohamed bin Zayed University of Artificial Intelligence, and Inception**: [JAIS](models/2023.md#jais)
 - <a name="baichuan-inc"></a>**Baichuan Inc.**: [Baichuan 2](models/2023.md#baichuan-2)
-- <a name="alibaba-cloud"></a>**Alibaba Cloud**: [Qwen](models/2023.md#qwen), [Qwen2](models/2024.md#qwen2), [Qwen2.5-Coder](models/2024.md#qwen25-coder), [Qwen2.5-Math](models/2024.md#qwen25-math), [Qwen2.5](models/2024.md#qwen25), [Qwen2.5-VL](models/2025.md#qwen25-vl), [Qwen2.5-Omni](models/2025.md#qwen25-omni), [Qwen3](models/2025.md#qwen3), [Qwen3-Next](models/2025.md#qwen3-next), [Qwen3-Omni](models/2025.md#qwen3-omni), [Qwen3-VL](models/2025.md#qwen3-vl), [Tongyi DeepResearch](models/2025.md#tongyi-deepresearch), [Qwen3.5](models/2026.md#qwen35), [Qwen3-Coder-Next](models/2026.md#qwen3-coder-next), [Qwen3.6](models/2026.md#qwen36), [Qwen3.5-Omni](models/2026.md#qwen35-omni), [Qwen3.8](models/2026.md#qwen38), [Qwen4-35B-A3B](models/2026.md#qwen4-35b-a3b)
 - <a name="mistral-ai"></a>**Mistral AI**: [Mistral 7B](models/2023.md#mistral-7b), [Mixtral 8x7B](models/2024.md#mixtral-8x7b), [Pixtral 12B](models/2024.md#pixtral-12b), [Magistral](models/2025.md#magistral), [Voxtral](models/2025.md#voxtral), [Ministral 3](models/2025.md#ministral-3), [Mistral Large 3](models/2025.md#mistral-large-3), [Devstral 2](models/2025.md#devstral-2), [Mistral Small 4](models/2026.md#mistral-small-4), [Mistral Medium 3.5](models/2026.md#mistral-medium-35), [Mistral Large 4](models/2026.md#mistral-large-4), [Mistral 5 Flash Preview](models/2026.md#mistral-5-flash-preview)
 - <a name="deepseek-ai"></a>**DeepSeek-AI**: [DeepSeek-Coder](models/2023.md#deepseek-coder), [DeepSeek LLM](models/2024.md#deepseek-llm), [DeepSeekMoE](models/2024.md#deepseekmoe), [DeepSeekMath](models/2024.md#deepseekmath), [DeepSeek-V2](models/2024.md#deepseek-v2), [DeepSeek-Coder-V2](models/2024.md#deepseek-coder-v2), [DeepSeek-V3](models/2024.md#deepseek-v3), [DeepSeek-R1](models/2025.md#deepseek-r1), [DeepSeek-Prover-V2](models/2025.md#deepseek-prover-v2), [DeepSeekMath-V2](models/2025.md#deepseekmath-v2), [DeepSeek-V3.2](models/2025.md#deepseek-v32), [DeepSeek-V4](models/2026.md#deepseek-v4), [DeepSeek-V4.1-Flash](models/2026.md#deepseek-v41-flash)
 - <a name="epfl"></a>**EPFL**: [Meditron](models/2023.md#meditron)
 - <a name="carnegie-mellon-university-and-princeton-university"></a>**Carnegie Mellon University, and Princeton University**: [Mamba](models/2023.md#mamba), [Mamba-2](models/2024.md#mamba-2)
 - <a name="llm360"></a>**LLM360**: [Amber and CrystalCoder](models/2023.md#amber-and-crystalcoder)
-- <a name="google-deepmind"></a>**Google DeepMind**: [Gemini 1.0](models/2023.md#gemini-10), [Griffin](models/2024.md#griffin), [Gemini 1.5](models/2024.md#gemini-15), [Gemma](models/2024.md#gemma), [CodeGemma](models/2024.md#codegemma), [Gemma 2](models/2024.md#gemma-2), [Gemma 3](models/2025.md#gemma-3), [Gemini 2.5](models/2025.md#gemini-25), [Gemma 3n](models/2025.md#gemma-3n), [Gemma 4](models/2026.md#gemma-4), [DiffusionGemma](models/2026.md#diffusiongemma)
+- <a name="google-deepmind"></a>**Google DeepMind**: [Gemini 1.0](models/2023.md#gemini-10), [Griffin](models/2024.md#griffin), [Gemini 1.5](models/2024.md#gemini-15), [Gemma](models/2024.md#gemma), [RecurrentGemma](models/2024.md#recurrentgemma), [CodeGemma](models/2024.md#codegemma), [PaliGemma](models/2024.md#paligemma), [Gemma 2](models/2024.md#gemma-2), [Gemma 3](models/2025.md#gemma-3), [Gemini 2.5](models/2025.md#gemini-25), [Gemma 3n](models/2025.md#gemma-3n), [Gemini 3 Pro](models/2025.md#gemini-3-pro), [Gemma 4](models/2026.md#gemma-4), [DiffusionGemma](models/2026.md#diffusiongemma)
 - <a name="upstage"></a>**Upstage**: [SOLAR 10.7B](models/2023.md#solar-107b), [Solar Open](models/2026.md#solar-open), [Solar Open 2](models/2026.md#solar-open-2)
 - <a name="singapore-university-of-technology-and-design"></a>**Singapore University of Technology and Design**: [TinyLlama](models/2024.md#tinyllama)
 - <a name="allen-institute-for-ai"></a>**Allen Institute for AI**: [OLMo](models/2024.md#olmo), [OLMoE](models/2024.md#olmoe), [Molmo](models/2024.md#molmo), [Tulu 3](models/2024.md#tulu-3), [OLMo 2](models/2024.md#olmo-2), [Olmo 3](models/2025.md#olmo-3), [Olmo Hybrid](models/2026.md#olmo-hybrid), [Molmo 3](models/2026.md#molmo-3)
-- <a name="cohere"></a>**Cohere**: [Aya 101](models/2024.md#aya-101), [Aya 23](models/2024.md#aya-23), [Command A](models/2025.md#command-a), [Tiny Aya](models/2026.md#tiny-aya), [Command A+](models/2026.md#command-a), [North Mini Code](models/2026.md#north-mini-code)
+- <a name="cohere"></a>**Cohere**: [Aya 101](models/2024.md#aya-101), [Aya 23](models/2024.md#aya-23), [Aya Expanse](models/2024.md#aya-expanse), [Command A](models/2025.md#command-a), [Tiny Aya](models/2026.md#tiny-aya), [Command A+](models/2026.md#command-a), [North Mini Code](models/2026.md#north-mini-code)
 - <a name="stability-ai"></a>**Stability AI**: [Stable LM 2 1.6B](models/2024.md#stable-lm-2-16b)
 - <a name="equallai"></a>**Equall.ai**: [SaulLM-7B](models/2024.md#saullm-7b)
-- <a name="01ai"></a>**01.AI**: [Yi](models/2024.md#yi)
-- <a name="xai"></a>**xAI**: [Grok-1](models/2024.md#grok-1), [Grok-2](models/2024.md#grok-2)
-- <a name="shanghai-ai-laboratory"></a>**Shanghai AI Laboratory**: [InternLM2](models/2024.md#internlm2), [Intern-S1](models/2025.md#intern-s1), [Intern-S2-Preview](models/2026.md#intern-s2-preview)
+- <a name="01ai"></a>**01.AI**: [Yi](models/2024.md#yi), [Yi-Lightning](models/2024.md#yi-lightning)
+- <a name="xai"></a>**xAI**: [Grok-1](models/2024.md#grok-1), [Grok-2](models/2024.md#grok-2), [Grok 4](models/2025.md#grok-4)
+- <a name="shanghai-ai-laboratory"></a>**Shanghai AI Laboratory**: [InternLM2](models/2024.md#internlm2), [InternVL3](models/2025.md#internvl3), [Intern-S1](models/2025.md#intern-s1), [Intern-S2-Preview](models/2026.md#intern-s2-preview)
 - <a name="rwkv-project"></a>**RWKV Project**: [RWKV Eagle and Finch](models/2024.md#rwkv-eagle-and-finch)
 - <a name="tsinghua-university-and-modelbest"></a>**Tsinghua University, and ModelBest**: [MiniCPM](models/2024.md#minicpm), [MiniCPM4](models/2025.md#minicpm4), [MiniCPM5-15B-A2.5B](models/2026.md#minicpm5-15b-a25b)
 - <a name="apple"></a>**Apple**: [OpenELM](models/2024.md#openelm), [Apple Foundation Model (AFM)](models/2024.md#apple-foundation-model-afm)
 - <a name="ibm"></a>**IBM**: [Granite Code](models/2024.md#granite-code), [Granite 4.0](models/2025.md#granite-40), [Granite 4.2](models/2026.md#granite-42)
 - <a name="zyphra"></a>**Zyphra**: [Zamba](models/2024.md#zamba), [ZAYA1-8B](models/2026.md#zaya1-8b)
+- <a name="bilibili"></a>**Bilibili**: [Index-1.9B](models/2024.md#index-19b)
 - <a name="zhipu-ai"></a>**Zhipu AI**: [GLM-4](models/2024.md#glm-4), [GLM-4.1V-Thinking and GLM-4.5V](models/2025.md#glm-41v-thinking-and-glm-45v), [GLM-4.5](models/2025.md#glm-45), [GLM-4.6](models/2025.md#glm-46), [GLM-4.7](models/2025.md#glm-47), [GLM-5](models/2026.md#glm-5), [GLM-5.2](models/2026.md#glm-52), [GLM-5.3](models/2026.md#glm-53)
 - <a name="lg-ai-research"></a>**LG AI Research**: [EXAONE 3.0](models/2024.md#exaone-30), [EXAONE 4.0](models/2025.md#exaone-40), [K-EXAONE](models/2026.md#k-exaone), [EXAONE 4.5](models/2026.md#exaone-45), [K-EXAONE 2.0](models/2026.md#k-exaone-20)
 - <a name="nous-research"></a>**Nous Research**: [Hermes 3](models/2024.md#hermes-3), [Hermes 4](models/2025.md#hermes-4)
 - <a name="tencent"></a>**Tencent**: [Hunyuan-Large](models/2024.md#hunyuan-large), [Hunyuan-TurboS](models/2025.md#hunyuan-turbos), [Hunyuan-A13B](models/2025.md#hunyuan-a13b), [Hy4](models/2026.md#hy4)
+- <a name="inf-and-m-a-p"></a>**INF, and M-A-P**: [OpenCoder](models/2024.md#opencoder)
+- <a name="answerai-and-lighton"></a>**Answer.AI, and LightOn**: [ModernBERT](models/2024.md#modernbert)
 - <a name="minimax"></a>**MiniMax**: [MiniMax-01](models/2025.md#minimax-01), [MiniMax-M1](models/2025.md#minimax-m1), [MiniMax-M2](models/2025.md#minimax-m2), [MiniMax-M3](models/2026.md#minimax-m3), [MiniMax-M3.1-Flash](models/2026.md#minimax-m31-flash)
-- <a name="moonshot-ai"></a>**Moonshot AI**: [Kimi k1.5](models/2025.md#kimi-k15), [Moonlight](models/2025.md#moonlight), [Kimi-VL](models/2025.md#kimi-vl), [Kimi-Audio](models/2025.md#kimi-audio), [Kimi K2](models/2025.md#kimi-k2), [Kimi Linear](models/2025.md#kimi-linear), [Kimi K2 Thinking](models/2025.md#kimi-k2-thinking), [Kimi K2.5](models/2026.md#kimi-k25), [Kimi K2.6](models/2026.md#kimi-k26), [Kimi K3](models/2026.md#kimi-k3), [Kimi K3.1 Pro](models/2026.md#kimi-k31-pro)
+- <a name="moonshot-ai"></a>**Moonshot AI**: [Kimi k1.5](models/2025.md#kimi-k15), [Moonlight](models/2025.md#moonlight), [Kimi-VL](models/2025.md#kimi-vl), [Kimi-Audio](models/2025.md#kimi-audio), [Kimi-Dev](models/2025.md#kimi-dev), [Kimi K2](models/2025.md#kimi-k2), [Kimi Linear](models/2025.md#kimi-linear), [Kimi K2 Thinking](models/2025.md#kimi-k2-thinking), [Kimi K2.5](models/2026.md#kimi-k25), [Kimi K2.6](models/2026.md#kimi-k26), [Kimi K3](models/2026.md#kimi-k3), [Kimi K3.1 Pro](models/2026.md#kimi-k31-pro)
 - <a name="renmin-university-of-china-and-ant-group"></a>**Renmin University of China, and Ant Group**: [LLaDA](models/2025.md#llada), [LLaDA MoE v2](models/2026.md#llada-moe-v2)
 - <a name="reka-ai"></a>**Reka AI**: [Reka Flash 3](models/2025.md#reka-flash-3)
 - <a name="university-of-hong-kong-and-huawei-noahs-ark-lab"></a>**University of Hong Kong, and Huawei Noah's Ark Lab**: [Dream 7B](models/2025.md#dream-7b)
@@ -501,7 +537,7 @@ Ordered by each organization's earliest model in the list.
 - <a name="servicenow"></a>**ServiceNow**: [Apriel-1.5-15B-Thinker](models/2025.md#apriel-15-15b-thinker), [Apriel Agent Preview](models/2026.md#apriel-agent-preview)
 - <a name="ant-group"></a>**Ant Group**: [Ling 2.0](models/2025.md#ling-20), [LLaDA2.0](models/2025.md#llada20), [Ling 2.6 and Ring 2.6](models/2026.md#ling-26-and-ring-26)
 - <a name="liquid-ai"></a>**Liquid AI**: [LFM2](models/2025.md#lfm2), [LFM3](models/2026.md#lfm3)
-- <a name="boss-zhipin"></a>**Boss Zhipin**: [Nanbeige4-3B](models/2025.md#nanbeige4-3b)
+- <a name="boss-zhipin"></a>**Boss Zhipin**: [Nanbeige4-3B](models/2025.md#nanbeige4-3b), [Nanbeige4.3-3B](models/2026.md#nanbeige43-3b)
 - <a name="tsinghua-university-peng-cheng-laboratory-and-beijing-houdu-technology"></a>**Tsinghua University, Peng Cheng Laboratory, and Beijing Houdu Technology**: [PCMind-2.1-Kaiyuan-2B](models/2025.md#pcmind-21-kaiyuan-2b)
 - <a name="kakao"></a>**Kakao**: [Kanana-2](models/2025.md#kanana-2)
 - <a name="iquest-research"></a>**IQuest Research**: [IQuest-Coder-V1](models/2026.md#iquest-coder-v1)
@@ -522,7 +558,12 @@ Ordered by each organization's earliest model in the list.
 - <a name="writer"></a>**Writer**: [Palmyra x6](models/2026.md#palmyra-x6)
 - <a name="amd"></a>**AMD**: [Instella-MoE](models/2026.md#instella-moe)
 - <a name="ai-singapore"></a>**AI Singapore**: [SEA-LION v4.8](models/2026.md#sea-lion-v48)
+- <a name="aleph-alpha"></a>**Aleph Alpha**: [Bienenelfe 1](models/2026.md#bienenelfe-1)
+- <a name="taobao-and-tmall-group"></a>**Taobao and Tmall Group**: [MNN-Pocket-0.3B](models/2026.md#mnn-pocket-03b)
 - <a name="shanghai-innovation-institute"></a>**Shanghai Innovation Institute**: [Nex N3-266B-Base](models/2026.md#nex-n3-266b-base)
+- <a name="third-intelligence"></a>**Third Intelligence**: [edama-petit 0.1](models/2026.md#edama-petit-01)
+- <a name="perplexity-ai"></a>**Perplexity AI**: [Hydra 1 Flash](models/2026.md#hydra-1-flash)
+- <a name="maincode"></a>**Maincode**: [Matilda Quokka 1](models/2026.md#matilda-quokka-1)
 
 <!-- index:end -->
 
