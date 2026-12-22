@@ -71,38 +71,44 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
 	- [MiniMax](#minimax)
 	- [Moonshot AI](#moonshot-ai)
 	- [Renmin University of China, and Ant Group](#renmin-university-of-china-and-ant-group)
+	- [Reka AI](#reka-ai)
 	- [University of Hong Kong, and Huawei Noah's Ark Lab](#university-of-hong-kong-and-huawei-noahs-ark-lab)
 	- [Huawei](#huawei)
 	- [ByteDance Seed](#bytedance-seed)
 	- [Xiaomi](#xiaomi)
+	- [Prime Intellect](#prime-intellect)
 	- [rednote hi lab](#rednote-hi-lab)
 	- [Inception Labs](#inception-labs)
 	- [NAVER Cloud](#naver-cloud)
 	- [Baidu](#baidu)
 	- [StepFun](#stepfun)
+	- [Arcee AI](#arcee-ai)
 	- [Nous Research](#nous-research)
 	- [Meituan](#meituan)
 	- [Preferred Networks](#preferred-networks)
+	- [Mohamed bin Zayed University of Artificial Intelligence](#mohamed-bin-zayed-university-of-artificial-intelligence)
 	- [Swiss AI Initiative](#swiss-ai-initiative)
 	- [Ant Group](#ant-group)
 	- [Liquid AI](#liquid-ai)
 	- [Boss Zhipin](#boss-zhipin)
-	- [Prime Intellect](#prime-intellect)
+	- [Tsinghua University, Peng Cheng Laboratory, and Beijing Houdu Technology](#tsinghua-university-peng-cheng-laboratory-and-beijing-houdu-technology)
 	- [Kakao](#kakao)
 	- [IQuest Research](#iquest-research)
+	- [NorwAI](#norwai)
 	- [Upstage](#upstage)
 	- [SK Telecom](#sk-telecom)
 	- [EuroLLM Project](#eurollm-project)
 	- [Sarvam AI](#sarvam-ai)
-	- [Arcee AI](#arcee-ai)
 	- [Maritaca AI](#maritaca-ai)
 	- [AMALIA Project](#amalia-project)
 	- [Kuaishou](#kuaishou)
 	- [National Institute of Informatics](#national-institute-of-informatics)
 	- [Poolside](#poolside)
 	- [JetBrains](#jetbrains)
+	- [Li Auto](#li-auto)
 	- [Thinking Machines Lab](#thinking-machines-lab)
 	- [Motif Technologies](#motif-technologies)
+	- [Writer](#writer)
 	- [AMD](#amd)
 	- [AI Singapore](#ai-singapore)
 	- [Shanghai Innovation Institute](#shanghai-innovation-institute)
@@ -1577,6 +1583,47 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Sigma-MoE-Tiny](https://arxiv.org/abs/2512.16248)
+
+  ```yaml
+  Title: Sigma-MoE-Tiny Technical Report
+  model family: Sigma-MoE
+  date created: 2025-12-18
+  organization: Microsoft
+  innovation: Pushes sparsity to the limit by activating one expert out of up to 96 per layer, with a schedule that sparsifies gradually to keep the experts evenly used during training.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling
+  fine-tuning task: Supervised fine-tuning
+  optimizer: AdamW
+  number of parameters: 20B total, 0.5B activated
+  maximum number of parameters (in million): 20000
+  hardware used: NVIDIA A100-40GB GPUs
+  application: Text generation, research on sparse models
+  has source code: https://github.com/microsoft/ltp-megatron-lm
+  blog post: https://qghuxmu.github.io/Sigma-MoE-Tiny
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Aion 1.0 Instruct](https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B)
+
+  ```yaml
+  Title: Aion 1.0 Instruct (model card)
+  model family: Aion
+  date created: 2026-11-18
+  organization: Microsoft
+  innovation: The successor to Phi Silica as the language model built into Windows, published as open weights ahead of its rollout so that developers can test it.
+  pretraining architecture: Decoder
+  pretraining task: Causal language modeling
+  fine-tuning task: Instruction tuning, safety alignment
+  training corpus: Extension of the Phi Silica training data, with new synthetic data; about 6% multilingual
+  number of parameters: 2.3B
+  maximum number of parameters (in million): 2300
+  application: On-device summarization, rewriting, chat
+  has source code: https://github.com/microsoft/Aion-Instruct-Preview-Sample, https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 ----------------------------------------
 #### Huggingface
 
@@ -2162,6 +2209,28 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/ai21labs/AI21-Jamba-1.5-Large
   license: Jamba Open Model License
   research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Jamba2](https://huggingface.co/ai21labs/AI21-Jamba2-Mini)
+
+  ```yaml
+  Title: Jamba2 (model card and blog post)
+  model family: Jamba
+  date created: 2026-01-08
+  organization: AI21
+  innovation: A memory-efficient hybrid model for enterprise work that favours grounded answers and instruction following over long reasoning, built from the Jamba 1.5 pre-trained weights.
+  pretraining architecture: Hybrid decoder (Mamba and attention); Mixture-of-Experts in the Mini version
+  pretraining task: Causal language modeling
+  fine-tuning task: Supervised fine-tuning, Direct Preference Optimization, on-policy Reinforcement learning
+  training corpus: 500B curated tokens of mid-training on top of Jamba 1.5
+  number of parameters: 3B, 52B (12B activated)
+  maximum number of parameters (in million): 52000
+  extension: Jamba2 3B, Jamba2 Mini
+  application: Enterprise question answering, long documents, agents
+  has source code: https://huggingface.co/ai21labs/AI21-Jamba2-Mini, https://huggingface.co/ai21labs/AI21-Jamba2-3B
+  blog post: https://www.ai21.com/blog/introducing-jamba2/
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model, state space model
   ```
 
 ----------------------------------------
@@ -2814,6 +2883,27 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Falcon-H1R](https://arxiv.org/abs/2601.02346)
+
+  ```yaml
+  Title: Falcon-H1R: Pushing the Reasoning Frontiers with a Hybrid Model for Efficient Test-Time Scaling
+  model family: Falcon
+  date created: 2026-01-05
+  organization: Technology Innovation Institute
+  innovation: A 7B hybrid model tuned for reasoning that matches larger models, and whose fast parallel architecture makes it cheap to sample many answers and select the most confident ones.
+  pretraining architecture: Hybrid decoder with parallel attention and Mamba heads
+  pretraining task: Causal language modeling (post-training of Falcon-H1-7B-Base)
+  fine-tuning task: Supervised fine-tuning, Reinforcement learning (GRPO)
+  optimizer: AdamW
+  number of parameters: 7B
+  maximum number of parameters (in million): 7000
+  hardware used: NVIDIA H100 GPUs
+  application: Mathematics, coding, science
+  has source code: https://huggingface.co/tiiuae/Falcon-H1R-7B
+  license: Falcon LLM License
+  research problem: Large Language Models (LLMs), transformer model, state space model
+  ```
+
 ----------------------------------------
 #### Berkeley AI Research
 
@@ -3077,6 +3167,27 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Qwen3-Next](https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct)
+
+  ```yaml
+  Title: Qwen3-Next-80B-A3B (model card and blog post)
+  model family: Qwen
+  date created: 2025-09-10
+  organization: Alibaba Cloud
+  innovation: Mixes Gated DeltaNet with gated attention and a very sparse Mixture-of-Experts, so the base model beats Qwen3-32B at a tenth of the training cost and ten times the throughput on long inputs.
+  pretraining architecture: Hybrid decoder (Gated DeltaNet and gated attention), Mixture-of-Experts
+  pretraining task: Causal language modeling
+  fine-tuning task: Post-training for instruction following and reasoning
+  training corpus: 15T tokens
+  number of parameters: 80B total, 3B activated
+  maximum number of parameters (in million): 80000
+  extension: Qwen3-Next-80B-A3B Base, Instruct and Thinking
+  application: Long documents, chat, reasoning
+  has source code: https://github.com/QwenLM/Qwen3, https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model, linear attention
+  ```
+
 - [Qwen3-Omni](https://arxiv.org/abs/2509.17765)
 
   ```yaml
@@ -3115,6 +3226,27 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   extension: Qwen3-VL-Instruct, Qwen3-VL-Thinking
   application: Document and video understanding, visual mathematics, visual agents, coding from images
   has source code: https://github.com/QwenLM/Qwen3-VL, https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Thinking
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Tongyi DeepResearch](https://arxiv.org/abs/2510.24701)
+
+  ```yaml
+  Title: Tongyi DeepResearch Technical Report
+  model family: Qwen
+  date created: 2025-10-28
+  organization: Alibaba Cloud
+  innovation: An agent model for long web research tasks, trained end to end with agentic mid-training and post-training on fully synthetic data that needs no human annotation.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling (continued training of Qwen3-30B-A3B-Base)
+  fine-tuning task: Supervised fine-tuning, on-policy Reinforcement learning (adapted GRPO)
+  training corpus: Automatically synthesised agentic data
+  number of parameters: 30.5B total, 3.3B activated
+  maximum number of parameters (in million): 30500
+  application: Deep research, web search, information seeking
+  has source code: https://github.com/Alibaba-NLP/DeepResearch, https://huggingface.co/Alibaba-NLP/Tongyi-DeepResearch-30B-A3B
+  blog post: https://tongyi-agent.github.io/blog
   license: Open, Apache 2.0
   research problem: Large Language Models (LLMs), transformer model
   ```
@@ -3357,6 +3489,27 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Devstral 2](https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512)
+
+  ```yaml
+  Title: Devstral 2 (model card)
+  model family: Mistral
+  date created: 2025-12-09
+  organization: Mistral AI
+  innovation: Models for software engineering agents that explore codebases with tools and edit several files at once, released alongside the Mistral Vibe command-line coding agent.
+  pretraining architecture: Decoder
+  pretraining task: Causal language modeling
+  fine-tuning task: Instruction tuning for agentic coding
+  number of parameters: 24B, 123B
+  maximum number of parameters (in million): 123000
+  extension: Devstral Small 2
+  application: Software engineering agents, code assistants
+  has source code: https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512, https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
+  blog post: https://mistral.ai/news/devstral-2-vibe-cli
+  license: Modified MIT license (123B), Apache 2.0 (24B)
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 - [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
 
   ```yaml
@@ -3373,6 +3526,26 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/mistralai/Mistral-Small-4-119B-2603
   blog post: https://mistral.ai/news/mistral-small-4/
   license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Mistral Medium 3.5](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B)
+
+  ```yaml
+  Title: Mistral Medium 3.5 (model card and blog post)
+  model family: Mistral
+  date created: 2026-04-29
+  organization: Mistral AI
+  innovation: Mistral's first flagship to merge instruction following, reasoning and coding in one set of weights, with reasoning effort set per request; it is dense rather than a Mixture-of-Experts.
+  pretraining architecture: Decoder with vision encoder
+  pretraining task: Causal language modeling over text and images
+  fine-tuning task: Post-training for instruction following, reasoning and coding
+  number of parameters: 128B
+  maximum number of parameters (in million): 128000
+  application: Chat, reasoning, remote coding agents, image understanding
+  has source code: https://huggingface.co/mistralai/Mistral-Medium-3.5-128B
+  blog post: https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5
+  license: Modified MIT license
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -3394,6 +3567,25 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
   blog post: https://mistral.ai/news/mistral-large-4/
   license: Mistral Ecosystem Open-Weight License (modified MIT)
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Mistral 5 Flash Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+
+  ```yaml
+  Title: Mistral 5 Flash Preview (model card)
+  model family: Mistral
+  date created: 2026-12-17
+  organization: Mistral AI
+  innovation: The first Mistral model pre-trained jointly with NVIDIA, through the Nemotron Coalition; it is part of the NemoChonk family and offers a 1M-token context with selectable reasoning effort.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling over text and images
+  number of parameters: 422.1B total, 24.1B activated
+  maximum number of parameters (in million): 422100
+  extension: Mistral 5 Nano Preview
+  application: Coding copilots, agents, long documents
+  has source code: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview, https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+  license: Mistral 5 Ecosystem Open-Weight License
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -4174,6 +4366,25 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Grok-2](https://huggingface.co/xai-org/grok-2)
+
+  ```yaml
+  Title: Grok 2 (model card)
+  model family: Grok
+  date created: 2024-08-13
+  organization: xAI
+  innovation: xAI's 2024 flagship, launched as a closed model and published with open weights a year later, in August 2025; unlike the Grok-1 release, this is a post-trained chat model.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling
+  fine-tuning task: Post-training for chat
+  number of parameters: About 270B
+  maximum number of parameters (in million): 270000
+  application: Chat, reasoning, coding
+  has source code: https://huggingface.co/xai-org/grok-2
+  license: Grok 2 Community License Agreement
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 ----------------------------------------
 #### Shanghai AI Laboratory
 
@@ -4520,6 +4731,26 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [North Mini Code](https://huggingface.co/CohereLabs/North-Mini-Code-1.0)
+
+  ```yaml
+  Title: North Mini Code (model card and blog post)
+  model family: North
+  date created: 2026-06-09
+  organization: Cohere
+  innovation: Cohere's first agentic coding model, a small Mixture-of-Experts that alternates sliding-window attention with global attention that carries no positional embeddings.
+  pretraining architecture: Decoder, sparse Mixture-of-Experts (128 experts, 8 activated)
+  pretraining task: Causal language modeling
+  fine-tuning task: Post-training for tool use and agentic coding
+  number of parameters: 30B total, 3B activated
+  maximum number of parameters (in million): 30000
+  application: Code generation, software engineering agents, terminal tasks
+  has source code: https://huggingface.co/CohereLabs/North-Mini-Code-1.0
+  blog post: https://cohere.com/blog/north-mini-code
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 ----------------------------------------
 #### Zyphra
 
@@ -4636,6 +4867,26 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [GLM-4.7](https://huggingface.co/zai-org/GLM-4.7)
+
+  ```yaml
+  Title: GLM-4.7 (model card)
+  model family: GLM
+  date created: 2025-12-22
+  organization: Zhipu AI
+  innovation: Improves on GLM-4.6 in multilingual and terminal-based coding, tool use and interface design, and reasons between actions while preserving its thinking across turns.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling
+  fine-tuning task: Post-training for reasoning, coding and agents
+  number of parameters: 358B
+  maximum number of parameters (in million): 358000
+  extension: GLM-4.7-Flash
+  application: Agentic coding, web design, tool use, reasoning
+  has source code: https://github.com/zai-org/GLM-4.5, https://huggingface.co/zai-org/GLM-4.7
+  license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 - [GLM-5](https://arxiv.org/abs/2602.15763)
 
   ```yaml
@@ -4654,6 +4905,25 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   application: Agentic coding and software engineering
   has source code: https://github.com/zai-org/GLM-5, https://huggingface.co/zai-org/GLM-5
   blog post: https://z.ai/blog/glm-5
+  license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)
+
+  ```yaml
+  Title: GLM-5.2 (model card)
+  model family: GLM
+  date created: 2026-06-16
+  organization: Zhipu AI
+  innovation: Makes a 1M-token context usable for long tasks by reusing one sparse-attention index across every four layers, which cuts computation per token by 2.9 times at full length.
+  pretraining architecture: Decoder, Mixture-of-Experts with sparse attention
+  pretraining task: Causal language modeling, multi-token prediction
+  fine-tuning task: Post-training for coding and long-horizon agents
+  number of parameters: 753B
+  maximum number of parameters (in million): 753000
+  application: Long-horizon coding, agents, reasoning
+  has source code: https://github.com/zai-org/GLM-5, https://huggingface.co/zai-org/GLM-5.2
   license: Open, MIT license
   research problem: Large Language Models (LLMs), transformer model
   ```
@@ -4923,6 +5193,26 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [MiniMax-M2](https://huggingface.co/MiniMaxAI/MiniMax-M2)
+
+  ```yaml
+  Title: MiniMax-M2 (model card)
+  model family: MiniMax
+  date created: 2025-10-27
+  organization: MiniMax
+  innovation: A compact Mixture-of-Experts model for coding and agent workflows that keeps only 10B parameters active, trading size for lower latency and cost over long tool chains.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling
+  fine-tuning task: Post-training for coding and agent tasks
+  number of parameters: 230B total, 10B activated
+  maximum number of parameters (in million): 230000
+  extension: MiniMax-M2.1, MiniMax-M2.5, MiniMax-M2.7
+  application: Coding, agents, tool use
+  has source code: https://github.com/MiniMax-AI/MiniMax-M2, https://huggingface.co/MiniMaxAI/MiniMax-M2
+  license: Modified MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 - [MiniMax-M3](https://huggingface.co/MiniMaxAI/MiniMax-M3)
 
   ```yaml
@@ -4939,6 +5229,25 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   application: Coding, long-horizon agents, office work, multimodal understanding
   has source code: https://github.com/MiniMax-AI/MSA, https://huggingface.co/MiniMaxAI/MiniMax-M3
   blog post: https://minimax.io/blog/minimax-m3
+  license: MiniMax Community License
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [MiniMax-M3.1-Flash](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)
+
+  ```yaml
+  Title: MiniMax-M3.1-Flash (model card)
+  model family: MiniMax
+  date created: 2026-10-19
+  organization: MiniMax
+  innovation: Uses sparse attention in every layer, together with quantization-aware training and a built-in draft head, to make a multimodal agent model with a 1M-token context cheaper to run.
+  pretraining architecture: Decoder, Mixture-of-Experts with MiniMax Sparse Attention
+  pretraining task: Causal language modeling over text, image and video
+  fine-tuning task: Post-training for agent tasks, quantization-aware training
+  number of parameters: About 428B total, 23B activated
+  maximum number of parameters (in million): 428000
+  application: Coding, agents, computer use, cybersecurity
+  has source code: https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash
   license: MiniMax Community License
   research problem: Large Language Models (LLMs), transformer model
   ```
@@ -5050,6 +5359,26 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Kimi K2 Thinking](https://huggingface.co/moonshotai/Kimi-K2-Thinking)
+
+  ```yaml
+  Title: Kimi K2 Thinking (model card)
+  model family: Kimi
+  date created: 2025-11-06
+  organization: Moonshot AI
+  innovation: A thinking agent that interleaves reasoning with tool calls and stays on course for 200 to 300 consecutive calls; quantization-aware training makes INT4 its native format.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling
+  fine-tuning task: Post-training with interleaved reasoning and tool use, quantization-aware training
+  tokenization: Vocabulary of 160K
+  number of parameters: 1T total, 32B activated
+  maximum number of parameters (in million): 1000000
+  application: Agentic research, coding, writing, reasoning
+  has source code: https://huggingface.co/moonshotai/Kimi-K2-Thinking
+  license: Modified MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 - [Kimi K2.5](https://arxiv.org/abs/2602.02276)
 
   ```yaml
@@ -5069,6 +5398,27 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   application: Visual agents, coding, multimodal reasoning
   has source code: https://huggingface.co/moonshotai/Kimi-K2.5
   license: Modified MIT License
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Kimi K2.6](https://huggingface.co/moonshotai/Kimi-K2.6)
+
+  ```yaml
+  Title: Kimi K2.6 (model card)
+  model family: Kimi
+  date created: 2026-04-20
+  organization: Moonshot AI
+  innovation: A multimodal agent model that can split a job among up to 300 sub-agents working in parallel over 4,000 coordinated steps, and turns prompts and images into working interfaces.
+  pretraining architecture: Decoder, Mixture-of-Experts with MoonViT vision encoder
+  pretraining task: Causal language modeling over text and visual input
+  fine-tuning task: Post-training for coding and agent tasks
+  number of parameters: 1T total, 32B activated
+  maximum number of parameters (in million): 1000000
+  extension: Kimi K2.7 Code
+  application: Long-horizon coding, design, agent swarms
+  has source code: https://huggingface.co/moonshotai/Kimi-K2.6
+  blog post: https://www.kimi.com/ai-models/kimi-k2-6
+  license: Modified MIT license
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -5159,6 +5509,30 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/GSAI-ML/LLaDA-MoE-v2-30B-A3B-Base
   license: Open, Apache 2.0
   research problem: Large Language Models (LLMs), transformer model, diffusion model
+  ```
+
+----------------------------------------
+#### Reka AI
+
+- [Reka Flash 3](https://huggingface.co/RekaAI/reka-flash-3)
+
+  ```yaml
+  Title: Reka Flash 3 (model card)
+  model family: Reka
+  date created: 2025-03-11
+  organization: Reka AI
+  innovation: A 21B general-purpose reasoning model trained from scratch, meant for low-latency or on-device use, and released in a Llama-compatible format.
+  pretraining architecture: Decoder
+  pretraining task: Causal language modeling
+  fine-tuning task: Supervised fine-tuning on synthetic and public data, Reinforcement learning (RLOO with model-based and rule-based rewards)
+  tokenization: cl100k_base
+  number of parameters: 21B
+  maximum number of parameters (in million): 21000
+  extension: Reka Flash 3.1
+  application: Reasoning, chat, coding
+  has source code: https://huggingface.co/RekaAI/reka-flash-3
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
   ```
 
 ----------------------------------------
@@ -5320,6 +5694,28 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [MiMo-V2.5](https://huggingface.co/XiaomiMiMo/MiMo-V2.5)
+
+  ```yaml
+  Title: MiMo-V2.5 (model card)
+  model family: MiMo
+  date created: 2026-04-28
+  organization: Xiaomi
+  innovation: Adds vision and audio encoders to the MiMo-V2-Flash backbone so one model handles text, images, video and audio; a larger text-only Pro version targets tasks with thousands of tool calls.
+  pretraining architecture: Decoder, Mixture-of-Experts with hybrid sliding-window and global attention
+  pretraining task: Causal language modeling over text, image, video and audio, multi-token prediction
+  fine-tuning task: Supervised fine-tuning, agentic Reinforcement learning, multi-teacher on-policy distillation
+  training corpus: About 48T tokens (V2.5), 27T tokens (V2.5-Pro)
+  number of parameters: 310B (15B activated, V2.5), 1.02T (42B activated, V2.5-Pro)
+  maximum number of parameters (in million): 1020000
+  extension: MiMo-V2.5-Pro
+  application: Agents, software engineering, multimodal understanding
+  has source code: https://huggingface.co/XiaomiMiMo/MiMo-V2.5, https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro
+  blog post: https://mimo.xiaomi.com/mimo-v2-5
+  license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 - [MiMo-V2.6](https://arxiv.org/abs/2610.11959)
 
   ```yaml
@@ -5338,6 +5734,74 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   extension: MiMo-V2.6-Pro, MiMo-V2.6-Flash
   application: Coding and general agents, visual coding, cybersecurity, multimodal understanding
   has source code: https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL, https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL
+  license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+----------------------------------------
+#### Prime Intellect
+
+- [INTELLECT-2](https://arxiv.org/abs/2505.07291)
+
+  ```yaml
+  Title: INTELLECT-2: A Reasoning Model Trained Through Globally Decentralized Reinforcement Learning
+  model family: INTELLECT
+  date created: 2025-05-12
+  organization: Prime Intellect
+  innovation: The first 32B model trained by globally distributed reinforcement learning, in which a changing swarm of independent machines generates the rollouts and a verification scheme checks work from untrusted contributors.
+  pretraining architecture: Decoder
+  pretraining task: Causal language modeling (post-training of QwQ-32B)
+  fine-tuning task: Reinforcement learning (GRPO with modified clipping)
+  training corpus: 285K mathematics and coding tasks
+  number of parameters: 32B
+  maximum number of parameters (in million): 32000
+  application: Mathematics, coding, research on decentralized training
+  has source code: https://github.com/PrimeIntellect-ai/prime-rl, https://huggingface.co/PrimeIntellect/INTELLECT-2
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [INTELLECT-3](https://arxiv.org/abs/2512.16144)
+
+  ```yaml
+  Title: INTELLECT-3: Technical Report
+  model family: INTELLECT
+  date created: 2025-12-18
+  organization: Prime Intellect
+  innovation: Released together with the full stack that produced it, including the prime-rl framework for large-scale asynchronous reinforcement learning and an open hub of training environments.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling (post-training of GLM-4.5-Air-Base)
+  fine-tuning task: Supervised fine-tuning, Reinforcement learning
+  optimizer: Muon
+  number of parameters: 106B total, 12B activated
+  maximum number of parameters (in million): 106000
+  hardware used: NVIDIA H200 GPUs
+  hardware information: Reinforcement learning scaled up to 512 GPUs.
+  application: Mathematics, coding, science, agent tasks
+  has source code: https://github.com/PrimeIntellect-ai/prime-rl, https://huggingface.co/PrimeIntellect/INTELLECT-3
+  license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [INTELLECT-4](https://arxiv.org/abs/2612.35428)
+
+  ```yaml
+  Title: Intellect-4
+  model family: INTELLECT
+  date created: 2026-12-21
+  organization: Prime Intellect
+  innovation: Trained inside its own agent harness as a recursive language model that writes Python in a persistent kernel, calls tools from code, compacts its context and delegates subtasks to sub-agents.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling (post-training of DeepSeek-V4-Flash-Base)
+  fine-tuning task: Supervised fine-tuning, asynchronous Reinforcement learning
+  training corpus: 136B tokens for supervised fine-tuning, 0.6T tokens for reinforcement learning
+  optimizer: Muon, AdamW
+  number of parameters: 284B total, 13B activated
+  maximum number of parameters (in million): 284000
+  hardware used: NVIDIA B200 GPUs
+  hardware information: Reinforcement learning took about 9.5 days on 456 GPUs.
+  application: Long-running agents, coding, knowledge work
+  has source code: https://github.com/PrimeIntellect-ai/prime-rl, https://huggingface.co/PrimeIntellect/INTELLECT-4
   license: Open, MIT license
   research problem: Large Language Models (LLMs), transformer model
   ```
@@ -5451,6 +5915,29 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [ERNIE 5.5 Flash](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview)
+
+  ```yaml
+  Title: ERNIE 5.5 Flash (model cards)
+  model family: ERNIE
+  date created: 2026-11-05
+  organization: Baidu
+  innovation: Caches one entry per 128 tokens of history in most layers and uses sparse attention in the rest, keeping memory small at a 1M-token context; Baidu published the raw base model before the post-trained preview.
+  pretraining architecture: Decoder, Mixture-of-Experts with Heavily Compressed Attention and sparse attention
+  pretraining task: Causal language modeling, multi-token prediction
+  fine-tuning task: Mid-training and ongoing post-training (Preview)
+  training corpus: 33.5 trillion tokens
+  tokenization: Vocabulary of 201,216
+  number of parameters: 280B total, 14B activated
+  maximum number of parameters (in million): 280000
+  extension: ERNIE-5.5-Flash-Base, ERNIE-5.5-Flash-Preview
+  application: Coding, 3D modeling, knowledge work, content creation
+  has source code: https://huggingface.co/baidu/ERNIE-5.5-Flash-Base, https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
+  blog post: https://ernie.baidu.com/release/ernie-5-5-flash-preview/
+  license: ERNIE 5.5 Flash Base Model License (Base), Apache 2.0 (Preview)
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 ----------------------------------------
 #### StepFun
 
@@ -5495,6 +5982,24 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [Step 3.7 Flash](https://huggingface.co/stepfun-ai/Step-3.7-Flash)
+
+  ```yaml
+  Title: Step 3.7 Flash (model card)
+  model family: Step
+  date created: 2026-05-28
+  organization: StepFun
+  innovation: A fast vision language model for high-volume agent workloads, activating about 11B parameters per token and offering three selectable reasoning levels to balance speed, cost and depth.
+  pretraining architecture: Decoder, sparse Mixture-of-Experts with vision encoder
+  pretraining task: Causal language modeling over text and images
+  number of parameters: 198B total (196B language, 1.8B vision), about 11B activated
+  maximum number of parameters (in million): 198000
+  application: Document parsing, search agents, coding agents
+  has source code: https://huggingface.co/stepfun-ai/Step-3.7-Flash
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 - [Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview)
 
   ```yaml
@@ -5511,6 +6016,54 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/stepfun-ai/Step-5-Preview
   blog post: https://www.stepfun.com/step-5-preview
   license: StepFun Model License 1.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+----------------------------------------
+#### Arcee AI
+
+- [AFM-4.5B](https://huggingface.co/arcee-ai/AFM-4.5B)
+
+  ```yaml
+  Title: AFM-4.5B (model card)
+  model family: Arcee Foundation Models
+  date created: 2025-07-29
+  organization: Arcee AI
+  innovation: A small enterprise model that emphasises data quality, using a corpus curated with DatologyAI, and replaces SwiGLU with ReLU-squared activations so the network can be made sparse.
+  pretraining architecture: Decoder with grouped-query attention
+  pretraining task: Causal language modeling
+  fine-tuning task: Supervised fine-tuning, Reinforcement learning
+  training corpus: 8 trillion tokens (6.5 trillion general, 1.5 trillion mid-training with more mathematics and code)
+  number of parameters: 4.5B
+  maximum number of parameters (in million): 4500
+  extension: AFM-4.5B-Base
+  application: Enterprise assistants from cloud to edge
+  has source code: https://huggingface.co/arcee-ai/AFM-4.5B
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Trinity Large](https://arxiv.org/abs/2602.17004)
+
+  ```yaml
+  Title: Arcee Trinity Large Technical Report
+  model family: Trinity
+  date created: 2026-02-19
+  organization: Arcee AI
+  innovation: An open sparse Mixture-of-Experts model with interleaved local and global attention, gated attention and a new load-balancing method (SMEBU); all three Trinity models finished training without a single loss spike.
+  pretraining architecture: Decoder, Mixture-of-Experts with interleaved local and global gated attention
+  pretraining task: Causal language modeling
+  fine-tuning task: Supervised fine-tuning
+  training corpus: 17 trillion tokens (Large); 10 trillion tokens (Nano and Mini)
+  optimizer: Muon
+  tokenization: BPE, vocabulary of 200,000
+  number of parameters: 6B (1B activated, Nano), 26B (3B activated, Mini), 400B (13B activated, Large)
+  maximum number of parameters (in million): 400000
+  hardware used: 2,048 NVIDIA B300 GPUs (Large), 512 NVIDIA H200 GPUs (Nano and Mini)
+  extension: Trinity Nano, Trinity Mini, Trinity Large Preview, Trinity Large Thinking
+  application: Chat, reasoning, agents
+  has source code: https://huggingface.co/arcee-ai/Trinity-Large-Base
+  license: OpenMDW License 1.1
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -5609,6 +6162,28 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/pfnet/plamo-2-8b
   license: PLaMo Community License
   research problem: Large Language Models (LLMs), transformer model, state space model
+  ```
+
+----------------------------------------
+#### Mohamed bin Zayed University of Artificial Intelligence
+
+- [K2-Think](https://arxiv.org/abs/2509.07604)
+
+  ```yaml
+  Title: K2-Think: A Parameter-Efficient Reasoning System
+  model family: K2-Think
+  date created: 2025-09-09
+  organization: Mohamed bin Zayed University of Artificial Intelligence
+  innovation: A 32B reasoning system that rivals much larger models by combining post-training with planning before reasoning, test-time scaling and speculative decoding on inference-optimised hardware.
+  pretraining architecture: Decoder
+  pretraining task: Causal language modeling (post-training of Qwen2.5-32B)
+  fine-tuning task: Supervised fine-tuning on long chains of thought, Reinforcement learning (verifiable rewards)
+  number of parameters: 32B
+  maximum number of parameters (in million): 32000
+  application: Mathematical reasoning, science, coding
+  has source code: https://github.com/MBZUAI-IFM/K2-Think-SFT, https://huggingface.co/IFM/K2-Think
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
   ```
 
 ----------------------------------------
@@ -5755,6 +6330,29 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   research problem: Large Language Models (LLMs), transformer model
   ```
 
+- [LFM3](https://arxiv.org/abs/2612.00514)
+
+  ```yaml
+  Title: LFM3 Technical Report
+  model family: LFM
+  date created: 2026-11-30
+  organization: Liquid AI
+  innovation: Six edge models for text, vision, speech, combined audio and vision, and fast decisions, all sharing one backbone in which only a quarter of the layers keep a cache that grows with context.
+  pretraining architecture: Hybrid decoder with gated short convolutions, sliding-window attention and global attention
+  pretraining task: Causal language modeling; multimodal variants over images, video and audio
+  fine-tuning task: Supervised fine-tuning, Reinforcement learning, multi-teacher on-policy distillation
+  training corpus: 22T tokens
+  tokenization: Vocabulary of 128,000
+  number of parameters: 1.73B
+  maximum number of parameters (in million): 1730
+  extension: LFM3-1.7B, LFM3-VL-2B, LFM3-Audio-2B, LFM3-Omni-2B, d1-2B, d1-Omni-2B
+  application: Local agents, tool calling, speech, vision on phones and laptops
+  has source code: https://huggingface.co/LiquidAI/LFM3-1.7B
+  blog post: https://www.liquid.ai/blog/lfm3
+  license: LFM Open License v1.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
 ----------------------------------------
 #### Boss Zhipin
 
@@ -5780,50 +6378,25 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   ```
 
 ----------------------------------------
-#### Prime Intellect
+#### Tsinghua University, Peng Cheng Laboratory, and Beijing Houdu Technology
 
-- [INTELLECT-3](https://arxiv.org/abs/2512.16144)
-
-  ```yaml
-  Title: INTELLECT-3: Technical Report
-  model family: INTELLECT
-  date created: 2025-12-18
-  organization: Prime Intellect
-  innovation: Released together with the full stack that produced it, including the prime-rl framework for large-scale asynchronous reinforcement learning and an open hub of training environments.
-  pretraining architecture: Decoder, Mixture-of-Experts
-  pretraining task: Causal language modeling (post-training of GLM-4.5-Air-Base)
-  fine-tuning task: Supervised fine-tuning, Reinforcement learning
-  optimizer: Muon
-  number of parameters: 106B total, 12B activated
-  maximum number of parameters (in million): 106000
-  hardware used: NVIDIA H200 GPUs
-  hardware information: Reinforcement learning scaled up to 512 GPUs.
-  application: Mathematics, coding, science, agent tasks
-  has source code: https://github.com/PrimeIntellect-ai/prime-rl, https://huggingface.co/PrimeIntellect/INTELLECT-3
-  license: Open, MIT license
-  research problem: Large Language Models (LLMs), transformer model
-  ```
-
-- [INTELLECT-4](https://arxiv.org/abs/2612.35428)
+- [PCMind-2.1-Kaiyuan-2B](https://arxiv.org/abs/2512.07612)
 
   ```yaml
-  Title: Intellect-4
-  model family: INTELLECT
-  date created: 2026-12-21
-  organization: Prime Intellect
-  innovation: Trained inside its own agent harness as a recursive language model that writes Python in a persistent kernel, calls tools from code, compacts its context and delegates subtasks to sub-agents.
-  pretraining architecture: Decoder, Mixture-of-Experts
-  pretraining task: Causal language modeling (post-training of DeepSeek-V4-Flash-Base)
-  fine-tuning task: Supervised fine-tuning, asynchronous Reinforcement learning
-  training corpus: 136B tokens for supervised fine-tuning, 0.6T tokens for reinforcement learning
-  optimizer: Muon, AdamW
-  number of parameters: 284B total, 13B activated
-  maximum number of parameters (in million): 284000
-  hardware used: NVIDIA B200 GPUs
-  hardware information: Reinforcement learning took about 9.5 days on 456 GPUs.
-  application: Long-running agents, coding, knowledge work
-  has source code: https://github.com/PrimeIntellect-ai/prime-rl, https://huggingface.co/PrimeIntellect/INTELLECT-4
-  license: Open, MIT license
+  Title: PCMind-2.1-Kaiyuan-2B Technical Report
+  model family: PCMind
+  date created: 2025-12-08
+  organization: Tsinghua University, Peng Cheng Laboratory, Beijing Houdu Technology
+  innovation: A fully open 2B model showing how to pre-train well on limited resources: open datasets are benchmarked by quality quantile, scarce good data is repeated selectively, and samples are ordered by quality.
+  pretraining architecture: Decoder with QK-Norm
+  pretraining task: Causal language modeling
+  training corpus: Mixture of open-source datasets, used in five phases
+  number of parameters: 2B
+  maximum number of parameters (in million): 2000
+  hardware used: Huawei Ascend 910A accelerators
+  application: Text generation, research on data-efficient pre-training
+  has source code: https://huggingface.co/thu-pacman/PCMind-2.1-Kaiyuan-2B
+  license: Open, Apache 2.0
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -5872,6 +6445,33 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   application: Software engineering, competitive programming, tool use
   has source code: https://huggingface.co/IQuestLab/IQuest-Coder-V1-40B-Instruct
   license: Modified MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+----------------------------------------
+#### NorwAI
+
+- [NorwAI LLMs](https://arxiv.org/abs/2601.03034)
+
+  ```yaml
+  Title: NorwAI's Large Language Models: Technical Report
+  model family: NorLLM
+  date created: 2026-01-06
+  organization: NorwAI
+  innovation: A family of models for Norwegian and other Scandinavian languages, some trained from scratch and others adapted from Mistral, Llama 2, Mixtral and Magistral with a tokenizer extended for Norwegian.
+  pretraining architecture: Decoder; Mixture-of-Experts in the Mixtral-based model
+  pretraining task: Causal language modeling
+  fine-tuning task: Instruction tuning, Reinforcement learning from human feedback (news summarization)
+  training corpus: 25B to 88.45B tokens
+  tokenization: SentencePiece, vocabulary of 64K to 158K
+  number of parameters: 369M, 3B, 7B, 23B, 24B, 47B (8x7B)
+  maximum number of parameters (in million): 47000
+  hardware used: NVIDIA A100 and H100 GPUs
+  hardware information: NorGPT-23B took 53.1K GPU hours.
+  extension: NorGPT, NorLlama, NorwAI-Mistral, NorwAI-Llama2, NorwAI-Mixtral, NorwAI-Magistral
+  application: Norwegian text generation, assistants, summarization
+  has source code: https://huggingface.co/NorwAI/NorwAI-Mixtral-8x7B-instruct
+  license: Available to Nordic organizations, companies and students for research and experimental use
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -6019,33 +6619,6 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   has source code: https://huggingface.co/sarvamai/sarvam-105b, https://huggingface.co/sarvamai/sarvam-30b
   blog post: https://www.sarvam.ai/blogs/sarvam-30b-105b
   license: Open, Apache 2.0
-  research problem: Large Language Models (LLMs), transformer model
-  ```
-
-----------------------------------------
-#### Arcee AI
-
-- [Trinity Large](https://arxiv.org/abs/2602.17004)
-
-  ```yaml
-  Title: Arcee Trinity Large Technical Report
-  model family: Trinity
-  date created: 2026-02-19
-  organization: Arcee AI
-  innovation: An open sparse Mixture-of-Experts model with interleaved local and global attention, gated attention and a new load-balancing method (SMEBU); all three Trinity models finished training without a single loss spike.
-  pretraining architecture: Decoder, Mixture-of-Experts with interleaved local and global gated attention
-  pretraining task: Causal language modeling
-  fine-tuning task: Supervised fine-tuning
-  training corpus: 17 trillion tokens (Large); 10 trillion tokens (Nano and Mini)
-  optimizer: Muon
-  tokenization: BPE, vocabulary of 200,000
-  number of parameters: 6B (1B activated, Nano), 26B (3B activated, Mini), 400B (13B activated, Large)
-  maximum number of parameters (in million): 400000
-  hardware used: 2,048 NVIDIA B300 GPUs (Large), 512 NVIDIA H200 GPUs (Nano and Mini)
-  extension: Trinity Nano, Trinity Mini, Trinity Large Preview, Trinity Large Thinking
-  application: Chat, reasoning, agents
-  has source code: https://huggingface.co/arcee-ai/Trinity-Large-Base
-  license: OpenMDW License 1.1
   research problem: Large Language Models (LLMs), transformer model
   ```
 
@@ -6201,6 +6774,26 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   ```
 
 ----------------------------------------
+#### Li Auto
+
+- [Mach-Mind-4-Flash](https://arxiv.org/abs/2607.09375)
+
+  ```yaml
+  Title: Mach-Mind-4-Flash Technical Report
+  model family: Mach-Mind
+  date created: 2026-07-10
+  organization: Li Auto
+  innovation: Improves a compact model through post-training alone: separate experts for reasoning, general and agent tasks are fused by distillation, then reasoning chains are shortened by 19 to 46%.
+  pretraining architecture: Decoder, Mixture-of-Experts
+  pretraining task: Causal language modeling (post-training of Qwen3.5-35B-A3B)
+  fine-tuning task: Supervised fine-tuning, Reinforcement learning, multi-teacher on-policy distillation, Hybrid Median-length Policy Optimization
+  number of parameters: 35B total, 3B activated
+  maximum number of parameters (in million): 35000
+  application: Agents, tool use, reasoning, instruction following
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+----------------------------------------
 #### Thinking Machines Lab
 
 - [Inkling](https://huggingface.co/thinkingmachines/Inkling)
@@ -6217,6 +6810,25 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   maximum number of parameters (in million): 975000
   application: Agents, coding assistants, chat, multimodal understanding
   has source code: https://huggingface.co/thinkingmachines/Inkling, https://github.com/thinking-machines-lab/tinker-cookbook
+  license: Open, Apache 2.0
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+- [Inkling 2](https://huggingface.co/thinkingmachines/Inkling-2-Small)
+
+  ```yaml
+  Title: Inkling 2 Small and Mini (model cards)
+  model family: Inkling
+  date created: 2026-11-05
+  organization: Thinking Machines Lab
+  innovation: Trained in 4-bit NVFP4 precision from pre-training through post-training, so the compact checkpoint is the native one; the Small version routes each token to 8 of 384 experts.
+  pretraining architecture: Decoder, sparse Mixture-of-Experts with hybrid local and global attention and vision encoder
+  pretraining task: Causal language modeling over text and images
+  number of parameters: 594B total, 17B activated (Small), 26.4B total (Mini)
+  maximum number of parameters (in million): 594000
+  extension: Inkling 2 Small, Inkling 2 Mini
+  application: Agents, coding assistants, chat, image understanding
+  has source code: https://huggingface.co/thinkingmachines/Inkling-2-Small, https://huggingface.co/thinkingmachines/Inkling-2-Mini
   license: Open, Apache 2.0
   research problem: Large Language Models (LLMs), transformer model
   ```
@@ -6244,6 +6856,31 @@ A compilation of AWESOME things of Large Language Models (LLMs) is presented. Ea
   application: Reasoning, coding, tool use, Korean and English text generation
   has source code: https://huggingface.co/Motif-Technologies/Motif-3
   license: Open, MIT license
+  research problem: Large Language Models (LLMs), transformer model
+  ```
+
+----------------------------------------
+#### Writer
+
+- [Palmyra x6](https://arxiv.org/abs/2608.16620)
+
+  ```yaml
+  Title: Palmyra x6 Technical Report: An Agentic, Tool-Use Model Post-Trained via Anchored Supervised Fine-Tuning
+  model family: Palmyra
+  date created: 2026-08-17
+  organization: Writer
+  innovation: Adds agent skills to an open base model with a small set of synthetic trajectories and an anchored fine-tuning objective that keeps the model from losing the abilities it already had.
+  pretraining architecture: Decoder, Mixture-of-Experts with Multi-head Latent Attention and sparse attention
+  pretraining task: Causal language modeling (post-training of an open GLM-5-family base model)
+  fine-tuning task: Anchored supervised fine-tuning
+  training corpus: Synthetic agentic and tool-use trajectories
+  optimizer: Muon, Adam
+  number of parameters: 744B total, 40B activated
+  maximum number of parameters (in million): 744000
+  hardware used: NVIDIA H200 GPUs
+  hardware information: The production run used 64 GPUs.
+  application: Enterprise agents, tool calling, multi-step planning
+  license: Writer commercial license
   research problem: Large Language Models (LLMs), transformer model
   ```
 
